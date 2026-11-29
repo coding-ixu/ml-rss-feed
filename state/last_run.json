@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "last_run_at": "2026-11-28T22:11:25.445374+00:00",
-  "last_success_at": "2026-11-28T22:11:25.445382+00:00",
-  "target_date": "2026-11-28",
+  "last_run_at": "2026-11-29T22:10:29.583507+00:00",
+  "last_success_at": "2026-11-29T22:10:29.583517+00:00",
+  "target_date": "2026-11-29",
   "gmail_status": "ok",
   "failed_sources": [],
   "counts": {
-    "scanned_gmail": 15,
-    "scanned_rss": 3,
-    "in_window_gmail": 15,
-    "in_window_rss": 3,
-    "new_stories": 18,
+    "scanned_gmail": 12,
+    "scanned_rss": 0,
+    "in_window_gmail": 12,
+    "in_window_rss": 0,
+    "new_stories": 12,
     "digests_in_feed": 5
   },
   "success": true
