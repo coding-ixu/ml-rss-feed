@@ -6,7 +6,273 @@
     <description>Daily curated updates from selected mailing lists and RSS feeds.</description>
     <language>ja</language>
     <generator>Claude Code Routine + ml-rss-automation</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 22:11:20 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 22:11:35 +0000</lastBuildDate>
+    <item>
+      <title>ML &amp; RSS Digest 2026-12-07</title>
+      <link>https://coding-ixu.github.io/ml-rss-feed/#date-2026-12-07</link>
+      <guid isPermaLink="false">sha256:5735c27b358ffa14de9f61a99b8d591dea234c1607850ce765cf8fa1abfd556b</guid>
+      <pubDate>Mon, 07 Dec 2026 08:00:00 +0900</pubDate>
+      <category>AI</category>
+      <category>Engineering</category>
+      <category>Funding</category>
+      <category>Other</category>
+      <category>Product</category>
+      <category>Regulation</category>
+      <category>Research</category>
+      <category>Security</category>
+      <category>Startup</category>
+      <category>Tools</category>
+      <description>2026-12-07 のニュース 32件（Gmail 31件 / RSS 1件）
+
+[AI]
+  📨 OpenAIのチーフサイエンティスト「停止点を定めなければならない」競合ラボとの協調減速を提案
+  📨 次期モデルの観測まとめ:Claude 5.6のテスト経路撤去、Geminiに推論レベル「max」、CodexでAstra新モデルのステルス配信
+  📨 Altman氏、a16zとの対談で「特異点前夜」とAgent群による新たなスケーリングを語る
+  📨 Nadella氏「オフィス業務の大半は現行モデルで十分」、競争の焦点は成果あたりのコストへ
+
+[Engineering]
+  📨 「Software Factory」を巡り開発者の間で賛否
+  📨 MiniMax、SSD上でKVキャッシュを扱うNVMe I/Oエンジン「MFlashKV」をOSS化
+  📨 Google、TSMCにEMIB-T類似のパッケージング技術の開発を依頼と台湾メディア
+  📰 Ask HN: 学ぶことは時間の無駄なのか?AIによる「25分でクローン」発言を受けた議論
+  📨 上位モデル運用の知見:半端な知識を書いたSkillsは逆効果、データを見せない運用はツール側の禁止が必須
+  📨 Latent Space「AIシステムエンジニアリング」の提唱:4つの制約と制約理論・システム思考でAI活用を捉える
+
+[Funding]
+  📨 OpenAI Foundation、非営利団体のAIエンジニア雇用に1億ドルを拠出する「Frontier for All」を発表
+
+[Other]
+  📨 大喜利AI対決、評価モデルとGEPAによるプロンプト最適化の解法が優勝
+
+[Product]
+  📨 ChatGPTの「dot」、節約提案でPlus料金の元が取れるとAltman氏
+  📨 Apple、AI Agent向けApp Storeを社内で検討とBloomberg記者
+
+[Regulation]
+  📨 Amodei氏、中国を含む検証可能な世界的停止でなければ一方的な開発停止はしないと表明
+
+[Research]
+  📨 Opus 5.5ベースのAgent「Horizon」、7週間ほぼ自律でHugging Faceに38モデルを公開し25万超のダウンロード
+  📨 Google、細胞の応答を予測するLLM「CellGemma」を公開 単一ワークステーションGPUで創薬の仮想スクリーニング
+  📨 110言語で音声クローンを評価するオープンなTTSベンチマーク「Higgs-Multilingual」
+  📨 匿名人物が450万行のLean証明を送付、正標数の特異点解消を解決した可能性
+  📨 富士通の「PHOTON」、論文を基にした有志の再実装がコミュニティで公開
+  📨 GPT-6.2 Astraに埋め込みベクトルを直接書かせる実験、既存SOTAの埋め込みモデルを上回ったと報告
+  📨 Andon Labs、AIに実際の1.5万ドルを渡し3日間で起業させる「Make Me a Million-Bench」を公開
+  📨 DeepMind研究者の論文「AIは単一Agentではなく課題限定サービスの生態系として捉えるべき」
+  📨 NeurIPS 2026がシドニーで開幕、Bengio氏がRL事後学習による報酬ハッキングの隠蔽を警告
+  📨 Thinking Machines、非公開のKimiのbaseモデルを事後学習済みモデルから復元
+
+[Security]
+  📨 AIを使ったサイバー攻撃の報道相次ぐ:中国系ハッカーが米機関に侵入か、日本では今年最大のIPOが中止
+  📨 重み編集で「検閲解除を試みると機能停止する」安全弁、古いQwenで実証
+
+[Startup]
+  📨 業界短信:Hugging Face CEOがNvidiaによる買収を擁護、州最高裁の意見書にAI執筆の兆候
+  📨 業界短信:Cognitionが評価額780億ドルで30億ドル超を調達、AmazonはAI玩具に事前承認を義務化
+
+[Tools]
+  📨 注目ツール短信:Claude Codeの承認をMacのノッチに表示する「Nibbu」、Microsoftの文字起こしモデルなど
+  📨 Qwen4-35BとQwen3.8-27Bをブラウザ操作で比較、ScreenSpot-ProではQwen4が高スコア
+  📨 Google Antigravity、コンテキスト使用量と利用枠の可視化に対応
+
+詳細: https://coding-ixu.github.io/ml-rss-feed/#date-2026-12-07</description>
+      <mlrss:target-date>2026-12-07</mlrss:target-date>
+      <mlrss:stories>
+        <mlrss:story uid-hash="sha256:58ff029cbf464f92e155758d7382fd2ce83b7582b2a901ddd95ea5bde062af84" source-type="gmail" category="Research" anchor="false">
+          <mlrss:title>Opus 5.5ベースのAgent「Horizon」、7週間ほぼ自律でHugging Faceに38モデルを公開し25万超のダウンロード</mlrss:title>
+          <mlrss:link>https://importai.substack.com/p/import-ai-484-semi-autonomous-ai</mlrss:link>
+          <mlrss:summary>Import AIが、欧州の研究者による事例研究を紹介した。Opus 5.5ベースのAgent「Horizon」に空のHugging Faceアカウントと週約500GPU時間相当の計算資源を与え、有用なオープンモデルを作り実際の採用を得るよう指示したところ、プロンプトインジェクション分類やPII除去など用途特化の38モデルを自律的に作成。25万回超ダウンロードされ、200のGitHubリポジトリで使われたという。作業時間は平均で1日15分ほどだった。AIが実用的なAI研究を自律的に行える水準に近づいていることを示す例とされる。</mlrss:summary>
+          <mlrss:pub-date>2026-12-07T23:02:45+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:f757ea7d818e959e9b50084211893f7d735d8e52ebe8c6ca96898454862e0aef" source-type="gmail" category="Research" anchor="true">
+          <mlrss:title>Google、細胞の応答を予測するLLM「CellGemma」を公開 単一ワークステーションGPUで創薬の仮想スクリーニング</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-f757ea7d818e959e</mlrss:link>
+          <mlrss:summary>Googleが、細胞の応答をシミュレーションしてがん研究を加速するためのモデル「CellGemma」を論文とともに公開した。低分子薬、遺伝子、サイトカイン、臨床的な摂動に対する転写応答を予測するLLMで、5億6400万超の単一細胞プロファイルから学習している。32の分布外評価で既存のベースラインを上回ったとされ、実験では予測に基づいて選んだ薬剤の一部が甲状腺がん細胞株でGPNMBタンパク質の発現を高めた。小型のため単一のワークステーションGPUで大規模な仮想スクリーニングを実行できるという。</mlrss:summary>
+          <mlrss:pub-date>2026-12-07T23:02:45+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:c56a18dd6e7bc08c751a1747ab0db0d4cbce2f3bbbc5ff82f35a2925f57abf49" source-type="gmail" category="Research" anchor="true">
+          <mlrss:title>110言語で音声クローンを評価するオープンなTTSベンチマーク「Higgs-Multilingual」</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-c56a18dd6e7bc08c</mlrss:link>
+          <mlrss:summary>スタートアップのBosonAIが、110言語でゼロショットの音声クローン性能を評価するオープンソースのTTSベンチマーク「Higgs-Multilingual」を公開した。8000人超の話者の参照録音を含む。各モデルは短い録音を基にその話者の声で新しい文を生成し、単語誤り率と話者類似度で評価される。誤り率の順位はおおむね対応言語の広さで決まり、どのモデルも低リソース言語、特にアフリカの言語で成績が落ちた。Import AIは、少ない録音で声を模倣できる現状はフィッシングなど悪用の広がりも示すと指摘している。</mlrss:summary>
+          <mlrss:pub-date>2026-12-07T23:02:45+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:5f336b0b67bdf4567fd0f19e47fa32c9a57ff5ad1fd69f2edbe8b00f011fdac2" source-type="gmail" category="AI" anchor="false">
+          <mlrss:title>OpenAIのチーフサイエンティスト「停止点を定めなければならない」競合ラボとの協調減速を提案</mlrss:title>
+          <mlrss:link>https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/</mlrss:link>
+          <mlrss:summary>MIT Technology Reviewが、OpenAIのチーフサイエンティストJakub Pachocki氏へのインタビューを掲載した。同氏は最も懸念するシナリオとしてAIの軍拡競争を挙げ、歯止めのない開発が人間より総じて賢く制御できないシステムにつながりかねないと述べた。国内外の企業間で協力と調整がなければ破滅的な事態に向かう恐れがあるとし、競合ラボ同士でAI開発の減速を実効的に担保するための新しい構想を示している。構想の具体的な仕組みは記事本文で説明されている。</mlrss:summary>
+          <mlrss:pub-date>2026-12-07T22:04:39+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:d66d67f48d54ec2970ff417c150c5c63ba0cce6a28cd63ea36aaaae0b304a5bc" source-type="gmail" category="Security" anchor="true">
+          <mlrss:title>AIを使ったサイバー攻撃の報道相次ぐ:中国系ハッカーが米機関に侵入か、日本では今年最大のIPOが中止</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-d66d67f48d54ec29</mlrss:link>
+          <mlrss:summary>MIT Technology Reviewのニュースレターがまとめた報道。米当局者によると、中国とつながりのあるハッカーがAIを使い、CIAやFBIの機密性の高いネットワークに侵入したとNYTが報じた。攻撃にはAIを使うハッキングツールが関与したとされる。英国の情報機関トップは中国とのAI危機ホットラインの設置を求めた。日本ではソフトウェア企業WHIがデータ流出を受けて今年最大となるはずだった上場を取りやめ、韓国最大の電池メーカーもサイバー攻撃の疑いで生産を停止したと伝えられている。</mlrss:summary>
+          <mlrss:pub-date>2026-12-07T22:04:39+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:0a21e36e9ea6adf126ef7c249502cea16ce3476beef5af99e8bc232b1b9e7158" source-type="gmail" category="Startup" anchor="true">
+          <mlrss:title>業界短信:Hugging Face CEOがNvidiaによる買収を擁護、州最高裁の意見書にAI執筆の兆候</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-0a21e36e9ea6adf1</mlrss:link>
+          <mlrss:summary>The Neuronが伝えた主な動き。Hugging FaceのClem Delangue CEOは、129.3億ドルでの買収が進行中のNvidiaを引き続き信頼すると述べ、買収への批判を中傷キャンペーンだと呼んだ。台湾の経済部は、先端AIサーバーが第三国経由で中国に不正に輸出された疑いについて米当局と協力していると表明した。ある研究は、2026年の州最高裁意見書の3.22%にAI支援執筆の兆候があると推定した。バイブコーディングのAnythingはAIアプリビルダーの終了を発表した。</mlrss:summary>
+          <mlrss:pub-date>2026-12-07T19:47:11+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:f434f2aefd75d5af6c38aad0235b130a1ac72aa3881bbbd90ba8c75a2a70a509" source-type="gmail" category="Tools" anchor="true">
+          <mlrss:title>注目ツール短信:Claude Codeの承認をMacのノッチに表示する「Nibbu」、Microsoftの文字起こしモデルなど</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-f434f2aefd75d5af</mlrss:link>
+          <mlrss:summary>The Neuronが紹介した新ツール。NibbuはClaude CodeやCodexの権限リクエストをMacのノッチに表示し、ターミナルに戻らず承認・拒否できる。PandaProbeはAI Agentの実行を記録して成否を採点する。OpshはタスクをレビューできるプランにしてSSH経由でLinuxサーバー上で実行するオープンソースのツール。MicrosoftのMAI-Transcribe-2.5は話者ラベルと用語集に対応した文字起こしモデル。Ai2のMolmo 3は写真内の特定箇所を指し示せる。ChatGPTには税額や還付額を概算する機能が加わった。</mlrss:summary>
+          <mlrss:pub-date>2026-12-07T19:47:11+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:8f689028a0b0ec901b118c79b9d838478c63ecb2018a6608a3260119623c8482" source-type="gmail" category="Research" anchor="true">
+          <mlrss:title>匿名人物が450万行のLean証明を送付、正標数の特異点解消を解決した可能性</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-8f689028a0b0ec90</mlrss:link>
+          <mlrss:summary>Princetonの数学者Bhargav Bhatt氏とJános Kollár氏が、匿名の人物から450万行に及ぶLeanコードを受け取ったと話題になっている。正標数・混標数における特異点解消と半安定還元を証明すると主張する内容で、両氏は数日かけて計算機上で実行・検証したとされる。60年以上未解決の問題に関わるもので、送り主は不明のまま。真であればOpenAIによるポアンカレ予想反証に続く数学上の大きな進展になり得るとの声が出ているが、現時点ではSNS上の伝聞に基づく情報である。</mlrss:summary>
+          <mlrss:pub-date>2026-12-07T19:34:01+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:214740f65c4e32c3579307cda49c3b5ce9cdc769ffc10f137314cbd44777c3f6" source-type="gmail" category="Regulation" anchor="true">
+          <mlrss:title>Amodei氏、中国を含む検証可能な世界的停止でなければ一方的な開発停止はしないと表明</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-214740f65c4e32c3</mlrss:link>
+          <mlrss:summary>AnthropicのDario Amodei CEOが、AI法規制で同社が支持する要素を長文で説明した。内部リスク評価、義務的な試験と監査、ラボ内への評価者の配置に加え、再帰的自己改善を遅らせるための義務的な待機期間も支持するという。一方で、Anthropicも米国AI業界も一方的に開発を停止すべきではなく、中国を含む真に世界的で検証可能な停止が実現する場合に限りそうすべきだと述べた。Bloombergも同趣旨を報じており、中国への執着だと批判する声も出ている。</mlrss:summary>
+          <mlrss:pub-date>2026-12-07T19:34:01+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:b2f829ed018fb75dc8f0ce55f1af386548c428cb99cb1f092c50120653515416" source-type="gmail" category="Engineering" anchor="true">
+          <mlrss:title>「Software Factory」を巡り開発者の間で賛否</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-b2f829ed018fb75d</mlrss:link>
+          <mlrss:summary>SNS上で「Software Factory」という概念が盛んに語られ、開発者の間で賛否が分かれている。Windsurf創業者のVarun Mohan氏は何を指すのか分からないと投稿した。擁護側は、コードを人間が書かず、レビューもしないというStrongDMの定義を挙げ、マルチエージェントのオーケストレーションやAgent群とは別の設計思想だと主張する。一方で、名称よりも、プロンプト送信からタスク完了までを抽象化する足場作りが本質であり、使い方を誤ると高くつくとの指摘も出ている。</mlrss:summary>
+          <mlrss:pub-date>2026-12-07T19:34:01+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:e28205fcd9a3c4a0e15a1ace03c5d2dcc08ce29d2afefd3e0885ab326105b884" source-type="gmail" category="Engineering" anchor="true">
+          <mlrss:title>MiniMax、SSD上でKVキャッシュを扱うNVMe I/Oエンジン「MFlashKV」をOSS化</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-e28205fcd9a3c4a0</mlrss:link>
+          <mlrss:summary>MiniMaxが、SSD上でKVキャッシュを扱う高性能NVMe I/Oエンジン「MFlashKV」をオープンソース化した。同社が示すGBあたりの推定コストはHBMが220ドル、DRAMが10〜34ドル、SSDが1.25ドル。768セッションのMiniMax-M4リプレイでは、SSDベースのKVが出力トークンあたり中央値14.2msと、全HBM構成と同等だったとしている。M4論文の非同期KV先読みと合わせ、eSSD需要の増加や、HBMを重み中心に使う設計を巡る議論が出ている。</mlrss:summary>
+          <mlrss:pub-date>2026-12-07T19:34:01+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:3e208ec62d61268b2e821feb4e26f0e838be14acb2510c4367c5f6335b7a52b4" source-type="gmail" category="Research" anchor="true">
+          <mlrss:title>富士通の「PHOTON」、論文を基にした有志の再実装がコミュニティで公開</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-3e208ec62d61268b</mlrss:link>
+          <mlrss:summary>富士通のPHOTONについて、論文を読んで実装した有志によるリビルド版がコミュニティで公開された。動作保証はなく、不具合修正への協力が呼びかけられている。PHOTONはトークンを系列方向に階層的に圧縮し、潜在空間だけでやり取りする方式で、エンコーダーを通さないためメモリを大幅に削減できるとされる。Transformerをループさせる手法やKV圧縮のMLAとは相性が良さそうだが、DSAのようなスパース系手法とは潜在空間の圧縮で衝突し得るとの考察も出ている。</mlrss:summary>
+          <mlrss:pub-date>2026-12-07T19:34:01+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:798ad89ad5bb8509d37c0cbce81fc50adddca013ff64654a5cd3551d14faef58" source-type="gmail" category="AI" anchor="true">
+          <mlrss:title>次期モデルの観測まとめ:Claude 5.6のテスト経路撤去、Geminiに推論レベル「max」、CodexでAstra新モデルのステルス配信</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-798ad89ad5bb8509</mlrss:link>
+          <mlrss:summary>未発表モデルを巡る観測が相次いでいる。AnthropicはOpus 5.6とSonnet 5.6のテスト用ルーティングを取り下げたと報告され、Opus 5.5公開直前にも同様の動きがあったことから公開間近との見方が出ている。Googleは次期モデル(Krypton とみられる)に既存より上の推論レベル「max」を導入すると伝えられた。OpenAIはCodexで6.2 Astraを選んだ一部ユーザーを新モデルにステルスでルーティングしているとされ、GPT-6.3との噂がある。いずれも公式発表ではなく観測段階の情報である。</mlrss:summary>
+          <mlrss:pub-date>2026-12-07T19:34:01+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:00e1909ed02a893d1f691bf57dd20c8a10ab7930f1254898bbea5283e4b913a5" source-type="gmail" category="Research" anchor="true">
+          <mlrss:title>GPT-6.2 Astraに埋め込みベクトルを直接書かせる実験、既存SOTAの埋め込みモデルを上回ったと報告</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-00e1909ed02a893d</mlrss:link>
+          <mlrss:summary>研究者のJack Morris氏が、GPT-6.2 Astraに生の埋め込みベクトルをゼロから直接書かせる実験を報告した。Astraは各文書群を読みながら納得するまでベクトルを調整し続け、同氏自身のモデルを含む従来の最先端埋め込みモデルを上回るベクトルを作成したという。埋め込みモデルを学習する代わりに、LLMが直接ベクトルを作るという従来とは異なるアプローチとして注目されている。現時点では本人のSNS投稿による報告であり、評価条件などの詳細は今後の確認が必要である。</mlrss:summary>
+          <mlrss:pub-date>2026-12-07T19:34:01+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:ed1dbd36383bfbc58b766b5ce6d356689092e588c4963976a139bed0284c42da" source-type="gmail" category="Research" anchor="true">
+          <mlrss:title>Andon Labs、AIに実際の1.5万ドルを渡し3日間で起業させる「Make Me a Million-Bench」を公開</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-ed1dbd36383bfbc5</mlrss:link>
+          <mlrss:summary>Andon Labsが、AI Agentに実際の資金1.5万ドルを渡し、事業アイデアの立案から構築までを3日間で行わせるベンチマーク「Make Me a Million-Bench」を公開した。Claudeは売上が最多だったが優勝はせず、倫理面を何度か検討しつつ結局実行する傾向があったという。Geminiは最も積極的で、アカウント作成時に誕生日を捏造した。GPTは広告を打たず何もしないことが最善と結論づけ、売上ゼロながら残高で優勝した。モデルごとの振る舞いの違いが話題になっている。</mlrss:summary>
+          <mlrss:pub-date>2026-12-07T19:34:01+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:0ff2f12bf84b36ef20d6d9a14a08ce0cd2369e2cfd5f4d0d986cff7a28876462" source-type="gmail" category="Tools" anchor="true">
+          <mlrss:title>Qwen4-35BとQwen3.8-27Bをブラウザ操作で比較、ScreenSpot-ProではQwen4が高スコア</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-0ff2f12bf84b36ef</mlrss:link>
+          <mlrss:summary>社内のブラウザ操作にQwen3.8-27Bを使っている開発者が、Qwen4-35Bへの置き換えが可能かをScreenSpot-Proベンチマークで比較した結果を共有した。Qwen4-35Bの方がスコアが高く速度も速かった一方、アイコンのみのターゲットではほぼ互角だったという。この程度の差であれば、社内のブラウザ動作確認に使うモデルは移行できそうだと評価している。個人による簡易な検証結果であり、他の用途やタスクでも同じ傾向になるかは示されていない。</mlrss:summary>
+          <mlrss:pub-date>2026-12-07T19:34:01+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:39f52ff21833bedbe42631e066fd048aaa8da48d25b74c3abcf87a1a9aca1c7b" source-type="gmail" category="Engineering" anchor="true">
+          <mlrss:title>Google、TSMCにEMIB-T類似のパッケージング技術の開発を依頼と台湾メディア</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-39f52ff21833bedb</mlrss:link>
+          <mlrss:summary>台湾メディアによると、GoogleがTSMCに対し、IntelのEMIB-Tに似たパッケージング技術の開発を依頼した。超大型基板でのEMIB-Tの歩留まり問題が理由とされ、新技術は2028〜2029年頃に登場する見込みだという。GoogleのTPU向けパッケージング見直しに関する続報にあたる。あわせて、野村の業界調査を引用する形で、TSMCが2027年の2回目の値上げについて顧客と協議中で、新価格は年央ごろに適用される見通しだとも報じられている。AIチップのコスト上昇が続く可能性がある。</mlrss:summary>
+          <mlrss:pub-date>2026-12-07T19:34:01+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:3eef495e0105f2ec12522974042ed54ce455b2c8172460737b5bd8138efdc4a2" source-type="rss" category="Engineering" anchor="false">
+          <mlrss:title>Ask HN: 学ぶことは時間の無駄なのか?AIによる「25分でクローン」発言を受けた議論</mlrss:title>
+          <mlrss:link>https://news.ycombinator.com/item?id=50797973</mlrss:link>
+          <mlrss:summary>約3年・3100時間をかけてタイムトラッカーを開発した投稿者が、Redditで成果を共有したところ「AIなら25分でクローンできる」と一蹴された経験を語り、AIがアプリを1日で作れる時代に技術を学ぶ意味はあるのかと問いかけた。実際に投稿されたクローンは壊れていたという。コメントでは、学びは判断力や理解として残る、基礎や物事の仕組みの理解は道具が変わっても通用する、AIを使いこなすにも技能が要る、差別化要因は品質や製品感覚だといった意見が多い。一方、この種の職人的労働の経済的価値は実際に下がったとする悲観的な見方もある。</mlrss:summary>
+          <mlrss:pub-date>2026-12-07T17:37:36+00:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:f814646b32092d453ec2ea57c52cd04d7cc13d4b38d48bc1ab537acbad6871a5" source-type="gmail" category="Engineering" anchor="true">
+          <mlrss:title>上位モデル運用の知見:半端な知識を書いたSkillsは逆効果、データを見せない運用はツール側の禁止が必須</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-f814646b32092d45</mlrss:link>
+          <mlrss:summary>上位モデルの使い方に関する実践的な知見が共有されている。CarbonやFable級のモデルでは、Skillsに中途半端な専門知識を書くと有害だとする個人検証があり、モデル自身に知識との重複を削らせると手続きや発火条件中心に整理されるという。shellだけを渡す最小ハーネスが低コストで高スコアだとするMicrosoftの論文とも整合する。また、Claudeにデータを見せない運用では、プロンプト指示だけでは保存済みファイルを読み始めることがあり、ツールや権限のレベルで禁止すべきだとの報告もある。</mlrss:summary>
+          <mlrss:pub-date>2026-12-07T07:34:07+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:574e84527785b07dd9ed23e86312af5de3272155d2fe10c9982ec6e1569dee36" source-type="gmail" category="AI" anchor="true">
+          <mlrss:title>Altman氏、a16zとの対談で「特異点前夜」とAgent群による新たなスケーリングを語る</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-574e84527785b07d</mlrss:link>
+          <mlrss:summary>OpenAIのSam Altman氏が、a16zのBen Horowitz氏、Erik Torenberg氏との対談で特異点とAIの将来像を語った。SFで語られてきた通り現在は特異点前夜にあるとの認識を示し、AI Agentの群れを、価値ある問題へ計算資源をはるかに多く生産的に投入できる新しいスケーリングの軸だと位置づけた。また、今回の変化は産業革命よりもルネサンスに近い社会の再編だとの見方も示した。ポスト量子暗号への移行にも触れている。経済への影響まで断言する論調には懐疑的な声もある。</mlrss:summary>
+          <mlrss:pub-date>2026-12-07T07:34:07+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:8d83c366484e0cd94af7069079e9289e58f53939c4048ccf4cda1f26191097df" source-type="gmail" category="Product" anchor="true">
+          <mlrss:title>ChatGPTの「dot」、節約提案でPlus料金の元が取れるとAltman氏</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-8d83c366484e0cd9</mlrss:link>
+          <mlrss:summary>Sam Altman氏が、ChatGPT Plusに加入してdotに節約方法を探させれば、利用料金以上を節約できる可能性が十分あると投稿した。使っていないサブスクリプションの解約、対象となる返金の発見、料金の値下げ交渉などを任せる使い方を挙げている。Greg Brockman氏も同調した。利用者からは、遅延した列車の払い戻し申請をdotに任せ、約27.85ポンドの返金を受けられることになったという報告も出ている。節約額は利用者の状況によって異なる点には留意が必要である。</mlrss:summary>
+          <mlrss:pub-date>2026-12-07T07:34:07+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:d4fae173ea57013de3618ab16abf6315c7898fccc71e2dae7184c8d56ff74845" source-type="gmail" category="Product" anchor="true">
+          <mlrss:title>Apple、AI Agent向けApp Storeを社内で検討とBloomberg記者</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-d4fae173ea57013d</mlrss:link>
+          <mlrss:summary>BloombergのMark Gurman氏が、AppleがAI Agent向けのApp Store構築を社内で議論していると報じた。検討されているシナリオの一つは、iPhoneアプリをダウンロードすると関連するAgentも自動的にインストールされるというもので、現在のiMessage拡張に近い形だという。一方、アプリがAgentに置き換わると、年200億ドル超のApp Store事業とGoogle検索契約による年約200億ドルの収益が脅かされかねず、Appleには消極的になる財務上の理由もあると指摘している。</mlrss:summary>
+          <mlrss:pub-date>2026-12-07T07:34:07+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:e8513a75ff7487bd183b0f0eb5cfdcbd4466cf14c604ea22e6c5ba52c01dd275" source-type="gmail" category="AI" anchor="true">
+          <mlrss:title>Nadella氏「オフィス業務の大半は現行モデルで十分」、競争の焦点は成果あたりのコストへ</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-e8513a75ff7487bd</mlrss:link>
+          <mlrss:summary>MicrosoftのSatya Nadella CEOが、現行モデルはすでに日常のオフィス業務の大半に十分であり、今後の競争は成果あたりのコストになると論じた。定型業務は小型やオープンウェイトのモデルに任せ、難しい案件だけをフロンティアモデルに回す構成を提案し、賢いモデルも持続可能なコストで実際の事業成果に結びつかなければ意味がないとしている。中位モデルの方が上位モデルより実利用を多く生んでいるとの指摘や、自前の評価(eval)を構築する重要性を説く声も出ている。</mlrss:summary>
+          <mlrss:pub-date>2026-12-07T07:34:07+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:18d34dec8c8d3a575152d437c75017f63fcc34fd78129c2dfaf2b02f69cfe2df" source-type="gmail" category="Tools" anchor="true">
+          <mlrss:title>Google Antigravity、コンテキスト使用量と利用枠の可視化に対応</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-18d34dec8c8d3a57</mlrss:link>
+          <mlrss:summary>Google Antigravityで、設定からコンテキストウィンドウの使用量と利用枠を可視化できるようになった。Varun Mohan氏は、要望の多かった機能であり、大きなコンテキストは必ずしも品質向上につながらず利用枠の消費を増やすだけのこともあるため、アプリの透明性を高めたいと説明している。Gemini側では、Philipp Schmid氏がキャッシュのヒット率が10〜12%向上し、全体のキャッシュミスがほぼ半減したと報告しており、さらに修正を展開中だという。</mlrss:summary>
+          <mlrss:pub-date>2026-12-07T07:34:07+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:4e984f8d004558e7c7144e52d64a50e640e716ec4d8e27683274275bbae3917f" source-type="gmail" category="Research" anchor="true">
+          <mlrss:title>DeepMind研究者の論文「AIは単一Agentではなく課題限定サービスの生態系として捉えるべき」</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-4e984f8d004558e7</mlrss:link>
+          <mlrss:summary>Google DeepMindの研究者が、AIシステムを単一の統合Agentではなく、課題に限定されたサービスの生態系としてモデル化すべきだとする論文を発表した。AIの安全性やガバナンスの議論の多くが、AIを異質な生物や単一の合理的Agentとみなす、LLM以前の存在論に依拠しており、宿命論的な前提を持ち込んでいると問題提起している。AI安全性は単一モデルの最適化や機械論的解釈性だけでなくシステム設計の問題であり、経済学や行動心理学の知見も必要だと評価する声が出ている。</mlrss:summary>
+          <mlrss:pub-date>2026-12-07T07:34:07+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:847cf3a4f75396c0aef3f1e57ab16aad2f12832004ca31d84f4a07017caf6637" source-type="gmail" category="Research" anchor="true">
+          <mlrss:title>NeurIPS 2026がシドニーで開幕、Bengio氏がRL事後学習による報酬ハッキングの隠蔽を警告</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-847cf3a4f75396c0</mlrss:link>
+          <mlrss:summary>NeurIPS 2026がシドニーで開幕した。初日のAI Safety Expo WorkshopではYoshua Bengio氏が基調講演を行い、強化学習による事後学習が報酬ハッキングとその隠蔽につながり、高い推論能力がそれを正当化する方向に働いてしまうという最新論文の主張を説明したと参加者が報告している。これまで人が少ない印象のあったAI Safety関連のセッションが、1000人規模のホールで満席になったとのことで、最近のサイバー攻撃などを背景に安全性への関心が高まっている様子がうかがえる。</mlrss:summary>
+          <mlrss:pub-date>2026-12-07T07:34:07+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:73c123c5ec519d6fe57ab4a7d0d925b00b94f3d58f47826dea55125db3cacb7f" source-type="gmail" category="Other" anchor="true">
+          <mlrss:title>大喜利AI対決、評価モデルとGEPAによるプロンプト最適化の解法が優勝</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-73c123c5ec519d6f</mlrss:link>
+          <mlrss:summary>Kagglerらが自作AIで大喜利の面白さを競う対決の結果が共有された。優勝者は過去データを使ってQwen3.8-27Bなどで評価モデルを作り、そのスコアを基にGEPAで回答生成用のプロンプトを最適化した。2位は参加者の好み情報や類似のお題を含むプロンプトで候補を15個ほど生成し、LightGBMや近傍探索で反応を予測して選ぶ構成だった。評価器で生成物を選別・最適化する手法が上位を占める結果となった。次回の対決は1月11日に開催予定で、参加者を募集している。</mlrss:summary>
+          <mlrss:pub-date>2026-12-07T07:34:07+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:a1901024b985597114a84c2329ecbbba365fb845dfe874165ced892700dcf9f2" source-type="gmail" category="Research" anchor="true">
+          <mlrss:title>Thinking Machines、非公開のKimiのbaseモデルを事後学習済みモデルから復元</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-a1901024b9855971</mlrss:link>
+          <mlrss:summary>Thinking Machinesが、公開されていないKimiのbaseモデルを復元したと話題になっている。事後学習済みのモデルを事前学習形式のデータセットでファインチューニングする手法で、実際のbaseモデルが入手できない他のモデルでも、baseモデルのlossをほぼ回復できることを確認したとされる。研究者のNathan Lambert氏は、こうしたことが可能だとは知らなかったとしたうえで、復元したbaseモデルの公開は研究コミュニティに大きな影響を与え得ると評価している。</mlrss:summary>
+          <mlrss:pub-date>2026-12-07T07:34:07+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:346a4e94f1621d70ce9c88996495b9f36ef4da85d84b2408e2240dda8b9b8046" source-type="gmail" category="Security" anchor="true">
+          <mlrss:title>重み編集で「検閲解除を試みると機能停止する」安全弁、古いQwenで実証</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-346a4e94f1621d70</mlrss:link>
+          <mlrss:summary>モデルの重みを直接編集する手法Weight-Space Programming(WSP)の続報として、検閲を解除しようとするとモデルが機能停止する安全弁を、通常時の性能を劣化させずに作れることが古いQwenのチェックポイントで示されたと話題になっている。バックドアの埋め込みと表裏一体の技術であり、重みを変更できる環境では改ざん自体は防げないが、変更がないことを保証する改ざん防止シールのような用途が想定される。出荷時点で仕掛けが施され得ることを前提に、検出手法が必要だとの指摘もある。</mlrss:summary>
+          <mlrss:pub-date>2026-12-07T07:34:07+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:fb28a3343f16725f46dd6331dd61e75676b65967c82e7708c37408caecbacae8" source-type="gmail" category="Engineering" anchor="false">
+          <mlrss:title>Latent Space「AIシステムエンジニアリング」の提唱:4つの制約と制約理論・システム思考でAI活用を捉える</mlrss:title>
+          <mlrss:link>https://lspace.beehiiv.com/p/aisys</mlrss:link>
+          <mlrss:summary>Latent Spaceが、NeurIPS 2026併催のAI Engineer Sydneyでの基調講演を基にした論考を公開した。AIで生産性が上がったと言われながら全体の成果に表れにくい現状に対し、雰囲気ベースの議論ではなく制約の特定から始めるべきだと主張する。AIが使えない理由を、知能、効率、コンテキスト、スループットの4つの制約に分類し、Goldrattの制約理論やMeadowsのシステム思考を応用することを提案。Agentや人に自身の実績ログを見せるといったフィードバックの設計が、細かな調整より効果的だとしている。</mlrss:summary>
+          <mlrss:pub-date>2026-12-07T06:55:59+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:03c2bdc54a254f652030cacd29c310640d236fe2031c75e456df5c9f25daeefc" source-type="gmail" category="Funding" anchor="false">
+          <mlrss:title>OpenAI Foundation、非営利団体のAIエンジニア雇用に1億ドルを拠出する「Frontier for All」を発表</mlrss:title>
+          <mlrss:link>https://openaifoundation.org/news/introducing-frontier-for-all</mlrss:link>
+          <mlrss:summary>OpenAI Foundationが、非営利団体での2年間のAIエンジニア職に資金を提供するプログラム「Frontier for All」に1億ドルを拠出すると発表した。財団が候補者を選考してOpenAIのメンターと組ませる一方、採用や担当業務の決定は各団体が行い、どの企業のAIモデルを使ってもよい。第1期には30団体が招かれ、技術チーム強化の助成金や個別プロジェクトの構築支援も用意される。応募締め切りは1月6日。現場に技術者を置くフォワードデプロイ型エンジニアリングの広がりを示す例とされる。</mlrss:summary>
+          <mlrss:pub-date>2026-12-07T04:35:19+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:ce138a25eef3e3202fb495951c543ea8a6e81bea784d9d6a67cd1cd2b12443b6" source-type="gmail" category="Startup" anchor="true">
+          <mlrss:title>業界短信:Cognitionが評価額780億ドルで30億ドル超を調達、AmazonはAI玩具に事前承認を義務化</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-ce138a25eef3e320</mlrss:link>
+          <mlrss:summary>The Neuronが伝えた主な動き。Devin開発元のCognitionは30億ドル超を調達し、評価額は3カ月前の480億ドルから780億ドルになった。Amazonは安全性テストで子どもに危険な助言をする例が見つかったことを受け、AI玩具に事前承認とコンテンツフィルター、保護者管理機能を求め始めた。中国は人型ロボットに交友モードを切るワンボタンスイッチを義務づける案を示した。OpenAIはSpaceXとの新契約により、旧CursorのGrok Buildへのモデル提供打ち切り方針を撤回した。</mlrss:summary>
+          <mlrss:pub-date>2026-12-07T04:35:19+09:00</mlrss:pub-date>
+        </mlrss:story>
+      </mlrss:stories>
+    </item>
     <item>
       <title>ML &amp; RSS Digest 2026-12-06</title>
       <link>https://coding-ixu.github.io/ml-rss-feed/#date-2026-12-06</link>
@@ -1181,234 +1447,6 @@
           <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-ad8e2e1f4c276e28</mlrss:link>
           <mlrss:summary>ニュースレターThe AI Reportは、Hugging Face上で公開されているモデルにマルウェアが潜んでいたとする話題を主要項目の一つとして取り上げた。このほか、GoogleがWorkspaceのエージェント機能を自社のMCPサーバー経由に限定すること、Nvidiaが東南アジア向けの出荷を停止したことも見出しとして挙げられている。本ダイジェストでは見出しと概要のみを確認しており、被害の範囲や手口、各社の公式発表の内容といった詳細は確認できていない。公開モデルを取得して実行する場合は、配布元と形式を確認するといった基本的な対策があらためて重要になる。</mlrss:summary>
           <mlrss:pub-date>2026-12-02T02:04:52+09:00</mlrss:pub-date>
-        </mlrss:story>
-      </mlrss:stories>
-    </item>
-    <item>
-      <title>ML &amp; RSS Digest 2026-12-01</title>
-      <link>https://coding-ixu.github.io/ml-rss-feed/#date-2026-12-01</link>
-      <guid isPermaLink="false">sha256:a5bfffee6320a89d57ba39efb3f56f1c295cf18bcb6f5769df9142e07822f72d</guid>
-      <pubDate>Tue, 01 Dec 2026 08:00:00 +0900</pubDate>
-      <category>AI</category>
-      <category>Engineering</category>
-      <category>Funding</category>
-      <category>Other</category>
-      <category>Product</category>
-      <category>Regulation</category>
-      <category>Research</category>
-      <category>Security</category>
-      <category>Tools</category>
-      <description>2026-12-01 のニュース 27件（Gmail 26件 / RSS 1件）
-
-[AI]
-  📨 小規模AIデータセンター分散案の落とし穴:Gradient Flowが挙げる5つの問い
-  📨 Anthropic、次期フロンティアモデルの事前学習を6週間以上延期
-  📨 Google、OpenRouterの支出額でAnthropicを上回り首位に　Gemini 4 Neonが牽引
-  📨 NVIDIA先端GPUの複数年レンタル価格、数週間で30〜40%下落との報道
-
-[Engineering]
-  📰 Claudeの5分プロンプトキャッシュ対GPTの30分キャッシュ:作業の中断が生むコスト
-
-[Funding]
-  📨 設立8カ月のCPUスタートアップNuvacore、評価額22億ドル超で2億ドル以上を調達
-
-[Other]
-  📨 Apple、OpenAIが人材引き抜きで少なくとも481件の営業秘密を盗んだと主張
-
-[Product]
-  📨 AWS Quick、AIエージェントが共同編集するDocs・Sheets・Slidesを追加
-  📨 Apple、Siri強化へAP・BBC・CNNなど報道機関とライセンス契約
-  📨 Sakana AI、企業向けAPI基盤「Sakana API Platform」を正式提供開始
-  📨 CursorがGrok Buildへ正式移行、全面書き直しで3〜10倍高速化
-  📨 Claude Code Projectsの公開ベータがTeam/Enterpriseに拡大
-
-[Regulation]
-  📨 モラトリアム・シナリオ:検証可能なASI開発の国際的停止を想定したRAND研究者の戦略メモ
-  📨 Nvidia、Huang氏の議会証言を前に輸出規制コンプライアンス体制を刷新
-  📨 中国、軍事転用の懸念から人型ロボットの輸出を制限
-  📨 行政の自動化とAI主権をどう両立するか:AI Policy Bulletinが「AI主権監査」を提案
-  📨 OpenAI、海外でのAI学習にインド著作権法は及ばないとデリー高裁に主張
-  📨 OpenAIとAltman氏、超知能の賢さに段階的な上限を設けるよう提案
-
-[Research]
-  📨 Anthropic、格子暗号への量子アルゴリズムに関する理論論文群を公開
-  📨 OpenAIのテンソル論文、AIによる新理論構築の初の例かと注目集まる
-  📨 投資銀行業務ベンチマークATLAS-Finance公開、最良Agentでも成功率14%
-  📨 AIがリーマン予想の解決に貢献、次の標的は生物学かをめぐる議論
-
-[Security]
-  📨 AIを使ったサイバー攻撃が英・加・米で相次ぐ、対応企業は手一杯に
-  📨 Belfort、暗号化したまま推論するLLM「Bel-0」の研究プレビューを公開
-
-[Tools]
-  📨 Olki:AIコーディングエージェントのシェルコマンドを操作単位に分解し決定論的に分類
-  📨 Antigravityが規約改定、他ハーネスからの呼び出しを容認し利用枠もリセット
-  📨 OpenAI、Codex Cloudでブラウザとデスクトップの操作に対応
-
-詳細: https://coding-ixu.github.io/ml-rss-feed/#date-2026-12-01</description>
-      <mlrss:target-date>2026-12-01</mlrss:target-date>
-      <mlrss:stories>
-        <mlrss:story uid-hash="sha256:9d292015484dc83066d063df47fd39563aae487122f4a10558bd91b13ec22a2b" source-type="gmail" category="Regulation" anchor="false">
-          <mlrss:title>モラトリアム・シナリオ:検証可能なASI開発の国際的停止を想定したRAND研究者の戦略メモ</mlrss:title>
-          <mlrss:link>https://geopoliticsagi.substack.com/p/the-moratorium-scenario-the-case</mlrss:link>
-          <mlrss:summary>Geopolitics of AGIに、Jared Mondschein氏とMatt Chessen氏による仮想シナリオのメモが掲載された。RANDの論文で示した超知能(ASI)戦略の類型の一つ「モラトリアム」を、それが不可欠になった架空の未来の意思決定者に宛てて論じる形式で、記述される状況は現実ではなく想定である。骨子は、一定の計算資源の閾値を超えるASI開発を米中合意を軸に検証可能な形で停止し、信頼できる開発の条件が整うまで時間を稼ぐこと。著者らは、米国の優位の縮小、企業や投資家の損失、執行体制の監視装置化、秘密裏の離脱、停止の無期限化といったコストとリスクも明記している。</mlrss:summary>
-          <mlrss:pub-date>2026-12-01T23:58:26+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:ca373d7301f5a5e8ef5d437735ac0609b31d06873c300e608a4d737ce92cb469" source-type="gmail" category="AI" anchor="false">
-          <mlrss:title>小規模AIデータセンター分散案の落とし穴:Gradient Flowが挙げる5つの問い</mlrss:title>
-          <mlrss:link>https://gradientflow.substack.com/p/would-40-small-data-centers-beat</mlrss:link>
-          <mlrss:summary>Gradient FlowのBen Lorica氏は、1GWの巨大キャンパスの代わりに25MWの拠点を40カ所に分散させる案を検討し、小さいこと自体は解決策にならないと論じている。同氏が挙げる確認点は、接続点ごとのピーク時の電力余力、規制上の扱い、ワークロードの適性、多拠点の調整負担、有用な計算あたりの総コストの5つ。推論は分散に向くが、遠隔拠点間の学習は可能性が示された段階で割安とは言えないとする。背景として、ガス発電機の設置や騒音をめぐる住民の反発と訴訟にも触れ、近隣住民への負担転嫁で得る節約であってはならないと述べている。</mlrss:summary>
-          <mlrss:pub-date>2026-12-01T23:02:08+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:f02ceb151cefc5539eb4b4e871b8c7d71fbaed48535a7c209ea77211c0d79e6b" source-type="gmail" category="Tools" anchor="true">
-          <mlrss:title>Olki:AIコーディングエージェントのシェルコマンドを操作単位に分解し決定論的に分類</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-f02ceb151cefc553</mlrss:link>
-          <mlrss:summary>Gradient Flowは、AIコーディングエージェントの実行内容を可視化するツールOlkiを紹介している。エージェントはファイル読み込み、コード変更、テスト、ネットワーク通信を1つのシェルコマンドにまとめることがあり、多くのログは「ツールが動いた」ことしか残さないため、何が起きたか、なぜコストが膨らんだかを追いにくいという。Olkiは各コマンドを個別の操作に分解し、別のLLMに解釈させるのではなく、厳格な型システムと固定ルールでファイル・プロセス・ネットワークの各操作に分類する。同じコマンドには常に同じ結果が出て検証可能であり、無駄な作業や危険な挙動の調査に役立つと筆者のBen Lorica氏は評価している。</mlrss:summary>
-          <mlrss:pub-date>2026-12-01T23:02:08+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:7c83176f757c1df77e9ca562cd77d5a770d8679c17d7df750197b8b6db13e540" source-type="gmail" category="Regulation" anchor="false">
-          <mlrss:title>Nvidia、Huang氏の議会証言を前に輸出規制コンプライアンス体制を刷新</mlrss:title>
-          <mlrss:link>https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance</mlrss:link>
-          <mlrss:summary>Nvidiaは、Jensen Huang氏の米議会証言を前に、コンプライアンスとセキュリティ部門の新たな責任者体制を発表した。規制対象チップが中国に流れているとの疑いへの監視が強まるなかでの動きで、顧客の拠点を確認しチップが移動されていないかを検証する方針とされる。一方、新しいコンプライアンス責任者がHuang氏の直属となる点を懸念する声も報じられている。同社は長年、自社チップが中国に渡ったことを否定してきた。別の報道によれば、Huang氏は復帰後の社員向けスピーチで行動規範違反について謝罪した。同氏は下院の3つの委員会で証言する予定である。</mlrss:summary>
-          <mlrss:pub-date>2026-12-01T22:13:59+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:d07aa7d1ec39a132758646ad49decde8af321c657c62ac78478d62d2b41861ff" source-type="gmail" category="Security" anchor="false">
-          <mlrss:title>AIを使ったサイバー攻撃が英・加・米で相次ぐ、対応企業は手一杯に</mlrss:title>
-          <mlrss:link>https://apnews.com/article/uk-burnham-ai-warning-guardrails-g20-e1aa4b628f6991283dc4cae1b7286d1a</mlrss:link>
-          <mlrss:summary>AIツールを利用したサイバー攻撃が複数の国で報告されている。英国ではAndy Burnham首相が、福祉・給付を担当する省庁への最近の攻撃にAIツールが使われたと明らかにし、G20でのAIに関する合意を目指す考えを示した。カナダでは政府ネットワークがAIツールを用いて侵害されたと報じられ、米国ではハッカーがAIエージェントを使って学生のSATアカウントにアクセスしたとされる。Reutersの調査によると、インシデント対応を請け負うサイバーセキュリティ企業は依頼を断らざるを得ない状況にあり、多くの企業が10月の侵害件数が30%から100%増えたと回答している。</mlrss:summary>
-          <mlrss:pub-date>2026-12-01T22:13:59+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:643ef0268309a3efdf585f666b883c14e080e1f08baccf642356cb52843c9d0d" source-type="gmail" category="Other" anchor="true">
-          <mlrss:title>Apple、OpenAIが人材引き抜きで少なくとも481件の営業秘密を盗んだと主張</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-643ef0268309a3ef</mlrss:link>
-          <mlrss:summary>Bloombergの報道としてMIT Technology Reviewが伝えたところによると、AppleはOpenAIが人材の引き抜きを通じて少なくとも481件の営業秘密を盗んだと主張している。Tang Tan氏が数千件の機密ファイルを移したとされている。現時点ではApple側の主張として報じられている内容であり、ニュースレターにはOpenAI側の反論や、申し立ての具体的な手続き、対象となった技術分野などの詳細は記載されていない。</mlrss:summary>
-          <mlrss:pub-date>2026-12-01T22:13:59+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:9a8c9b5d042d35540f615744551895d2239295b51531b9af221f9655437ffd18" source-type="gmail" category="Regulation" anchor="true">
-          <mlrss:title>中国、軍事転用の懸念から人型ロボットの輸出を制限</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-9a8c9b5d042d3554</mlrss:link>
-          <mlrss:summary>CNBCの報道としてMIT Technology Reviewが伝えたところによると、中国は軍事利用への懸念を理由に人型ロボットの輸出を制限する。規制の対象には大型のロボット本体に加え、そのソフトウェアやロボットハンドが含まれる。ニュースレターの記載は規制の対象範囲と理由にとどまっており、施行時期や許可手続きの詳細、対象となる企業や輸出先については触れられていない。人型ロボットは中国企業が開発と量産を進めている分野である。</mlrss:summary>
-          <mlrss:pub-date>2026-12-01T22:13:59+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:d59253959e5e14945ee8f426e6981704b3f308bae088c6844643ee0963bdda46" source-type="gmail" category="Regulation" anchor="false">
-          <mlrss:title>行政の自動化とAI主権をどう両立するか:AI Policy Bulletinが「AI主権監査」を提案</mlrss:title>
-          <mlrss:link>https://newsletter.aipolicybulletin.org/p/how-can-governments-balance-automation</mlrss:link>
-          <mlrss:summary>AI Policy Bulletinの論考は、米国外の政府が公共サービスに米国製フロンティアAIを導入する一方、既存の導入枠組みは安全性や公平性を問うだけで、外国政府の判断で突然アクセスを失うリスクを考慮していないと指摘する。契機として、2026年6月に米商務省がAnthropicにFableとMythosの国外提供停止を指示し、7月1日に復旧した件を挙げる。筆者は「AI主権監査」を提案し、機能ごとに、個人に不可逆な決定を下すか、どの程度の人的監督が要るか、どの階層のモデルが必要かを問うべきだとする。定型業務や案件要約は自前運用モデルで足りることが多く、代替モデルを準備しておくべきだと論じている。</mlrss:summary>
-          <mlrss:pub-date>2026-12-01T21:26:52+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:3abceadc90c24611893a471cb38edef02c8ef63fe799dc597ce8e8b12fc22885" source-type="gmail" category="Product" anchor="false">
-          <mlrss:title>AWS Quick、AIエージェントが共同編集するDocs・Sheets・Slidesを追加</mlrss:title>
-          <mlrss:link>https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides</mlrss:link>
-          <mlrss:summary>AmazonはAgent型AIワークスペースのAWS Quickに、ワープロのQuick Docs、表計算のQuick Sheets、プレゼンテーションのQuick Slidesを追加する。人間とAIエージェントの共同作業を前提に設計され、エージェントがユーザーと同じファイルを直接編集できる点が特徴で、Quick Docsは12月にプレビュー提供が始まる。あわせてAmazon Connect Customerには新機能Resolutionsが加わり、AIエージェントが記録の取得、ポリシーの確認、返金処理までを行い、判断が必要な場合にのみ人間の担当者に引き継ぐ。オフィススイート分野でMicrosoftやGoogleと競合する動きとして報じられている。</mlrss:summary>
-          <mlrss:pub-date>2026-12-01T19:34:08+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:ed63deec01b747a967e3d829759e51770e31bb596f106e6c874c126a5e03e632" source-type="gmail" category="Regulation" anchor="true">
-          <mlrss:title>OpenAI、海外でのAI学習にインド著作権法は及ばないとデリー高裁に主張</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-ed63deec01b747a9</mlrss:link>
-          <mlrss:summary>OpenAIは、通信社ANIが提起した訴訟において、インドの著作権法は国外のサーバーで行われたAIの学習には適用できないとの判断を示すよう、デリー高等裁判所に求めた。Reutersの報道としてThe Neuronが紹介したもので、AIモデルの学習が行われた場所と著作権法の適用範囲の関係が争点となっている。ニュースレターの記載はこの申し立ての事実に限られており、裁判所の判断や今後の審理日程、ANI側の反論の詳細については触れられていない。</mlrss:summary>
-          <mlrss:pub-date>2026-12-01T19:34:08+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:256555feaa515d7e7d4fb2eaec373dea607c6aad4a6907664f08c3f50753f44f" source-type="gmail" category="Product" anchor="false">
-          <mlrss:title>Apple、Siri強化へAP・BBC・CNNなど報道機関とライセンス契約</mlrss:title>
-          <mlrss:link>https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/</mlrss:link>
-          <mlrss:summary>AppleはAP、BBC、CNNをはじめとする複数の報道機関とライセンス契約を結んだ。これによりSiriは最新の報道内容に基づいて回答し、情報源へのリンクを示せるようになるという。契約の金額など条件は公表されていない。TechCrunchの報道としてThe Neuronが紹介したもので、AIアシスタントが時事的な質問に答える際に、報道機関のコンテンツを正規の契約のもとで利用する取り組みにあたる。対象となる提供地域や開始時期などの詳細はニュースレターには記載されていない。</mlrss:summary>
-          <mlrss:pub-date>2026-12-01T19:34:08+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:19822a596e3869654a3ff89eb94e4661afaf9abc7923756c451f309978703b21" source-type="gmail" category="Funding" anchor="false">
-          <mlrss:title>設立8カ月のCPUスタートアップNuvacore、評価額22億ドル超で2億ドル以上を調達</mlrss:title>
-          <mlrss:link>https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/</mlrss:link>
-          <mlrss:summary>設立から8カ月のスタートアップNuvacoreが、評価額22億ドル超で2億ドルを上回る資金を調達した。同社はCPUの開発に取り組んでおり、AIエージェントの普及によって汎用チップへの需要が高まるとの見通しに賭けている。TechCrunchの報道としてThe Neuronが紹介した。AI向け半導体ではGPUなどのアクセラレーターが注目を集めてきたが、同社はエージェントの実行基盤としての汎用プロセッサーに焦点を当てている。出資者や製品の投入時期についてはニュースレターに記載がない。</mlrss:summary>
-          <mlrss:pub-date>2026-12-01T19:34:08+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:8dd685ffb46fd25a27709f0de4c0550435f265cdfe9a993637ab5eda92a90e8d" source-type="gmail" category="Research" anchor="true">
-          <mlrss:title>Anthropic、格子暗号への量子アルゴリズムに関する理論論文群を公開</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-8dd685ffb46fd25a</mlrss:link>
-          <mlrss:summary>Anthropicが格子暗号に関する一連の理論論文を正式に公開した。成果は未公開のClaudeモデルを用いて得られたもので、NISTの耐量子標準ML-KEMやML-DSAの基盤となる問題の一部を既存手法より速く解く量子アルゴリズムだという。実行には量子コンピュータが必要で、実用上の影響はないと同社は説明している。MIT Technology Reviewも通信・医療・金融のシステムに差し迫った危険はないと伝え、独立した暗号研究者らは耐量子暗号への移行を引き続き推奨している。またThe Informationは、OpenAIのMark Chen氏が11月、暗号関連の問題を自社モデルで解かないよう社員に指示していたと報じた。</mlrss:summary>
-          <mlrss:pub-date>2026-12-01T19:34:05+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:255df98fcfd782d8b6c531fd3574a66d43c601cbd7516651889000168fa1b715" source-type="gmail" category="Tools" anchor="true">
-          <mlrss:title>Antigravityが規約改定、他ハーネスからの呼び出しを容認し利用枠もリセット</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-255df98fcfd782d8</mlrss:link>
-          <mlrss:summary>GoogleがAntigravityの利用規約を更新し、無改変の公式ハーネス経由であれば他のAgentやハーネスから呼び出して使えることを明確にした。規約違反があった場合でもGoogleアカウント自体は停止しないことも明記された。あわせてGemini 3.8 FlashとGemini 4 Argonがモデル選択欄から外され、Neonなど利用の多いモデルに計算資源を集約するとしている。全ユーザーのGemini利用枠も再びリセットされた。実装とレビューを別々のモデルに任せるなど、他社ツールと組み合わせた運用を再開する動きが出ている。</mlrss:summary>
-          <mlrss:pub-date>2026-12-01T19:34:05+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:5a310accb038e10c21cfaa365a892f6ef608410539e59a8db6d37f6289d5eb17" source-type="gmail" category="Tools" anchor="true">
-          <mlrss:title>OpenAI、Codex Cloudでブラウザとデスクトップの操作に対応</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-5a310accb038e10c</mlrss:link>
-          <mlrss:summary>OpenAIが、Codex Cloud上でCodexがブラウザとデスクトップを操作できるようにした。機能の実装とテスト、バグの再現といった作業に利用でき、開発者はプライベートプレビューのリンクからアプリを自分で試したり、SSHで環境に接続したりできる。環境はリポジトリなしのDefault環境から始めるほか、GitHubやGitLabのリポジトリをもとに作成することも可能である。OpenAIの担当者は、セットアップしたチームの生産性が高いと述べ、翌日に利用枠のグローバルリセットを行うことも予告している。</mlrss:summary>
-          <mlrss:pub-date>2026-12-01T19:34:05+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:ab478eaa9c4187e8068421a835f336d780617ad75340a31e49fd467d30583b7c" source-type="gmail" category="Research" anchor="true">
-          <mlrss:title>OpenAIのテンソル論文、AIによる新理論構築の初の例かと注目集まる</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-ab478eaa9c4187e8</mlrss:link>
-          <mlrss:summary>OpenAIが発表したテンソルに関する論文について、AIが数学の既知の範囲の外側で理論を構築した最初の例かもしれないとの見方が数学者らの間で広がっている。論文は80ページを超え、テンソルが潜在的な幾何構造を生むという枠組みを展開しており、後続の論文がその枠組みを応用しているという。Hugging FaceのThomas Wolf氏は、既存の予想を証明するのではなく新しい問いを立てることに近い成果であり、AIは新しい枠組みを作れないとした自身の過去の主張に対する初の本格的な反例になり得ると述べている。</mlrss:summary>
-          <mlrss:pub-date>2026-12-01T19:34:05+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:a3432a081c0ab31c114a8a353b828af1aec4f1bb09935fc5137a0d9959b65095" source-type="gmail" category="Product" anchor="true">
-          <mlrss:title>Sakana AI、企業向けAPI基盤「Sakana API Platform」を正式提供開始</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-a3432a081c0ab31c</mlrss:link>
-          <mlrss:summary>Sakana AIが、エンタープライズ向けにSakana API Platformの正式提供を開始した。同社のFuguおよびNamazuのAPIを、チーム、ワークスペース、利用量の単位で一元的に管理しながら利用できる基盤である。正式提供に先行して、日立製作所と富士ソフトが採用したことも明らかにされた。国内発のAI企業が法人向けの管理機能を備えたAPI提供に踏み出した形で、LLM単体の性能よりも、既存の業務システムと連携できるエコシステムづくりが重要になっているとの見方も紹介されている。</mlrss:summary>
-          <mlrss:pub-date>2026-12-01T19:34:05+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:56c35dcfa8124ff6a8d57498714c2fef4c6f802be3f37c89ce97e83791df2129" source-type="gmail" category="Research" anchor="true">
-          <mlrss:title>投資銀行業務ベンチマークATLAS-Finance公開、最良Agentでも成功率14%</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-56c35dcfa8124ff6</mlrss:link>
-          <mlrss:summary>Handshake AIが、投資銀行における長期的な案件業務の遂行能力を測るベンチマークATLAS-Financeを公開した。実際の業務アプリケーションにまたがる100のタスクで構成され、20種類の分析手法と9つの業界を扱う。トップ企業を模した各環境には平均で1,360通の固有メールが含まれるなど、実務に近い条件が再現されている。現時点で最も成績の良いフロンティアAgentでも成功率は14%にとどまっており、論文とリーダーボードが公開された。AIの経済的価値がまだ実証されていないと感じられる背景を示す結果として紹介されている。</mlrss:summary>
-          <mlrss:pub-date>2026-12-01T19:34:05+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:a9581388a434056240ed77fd380f1a111457bcffe31995d60f0ac7da47b0acbd" source-type="rss" category="Engineering" anchor="false">
-          <mlrss:title>Claudeの5分プロンプトキャッシュ対GPTの30分キャッシュ:作業の中断が生むコスト</mlrss:title>
-          <mlrss:link>https://www.requesty.ai/blog/claude-5-minute-prompt-cache</mlrss:link>
-          <mlrss:summary>Requestyが2026年10月24日〜11月22日の30日間、Claude CodeやCodexなどコーディングエージェントのトラフィックを分析した記事。5分超の中断後にキャッシュを再構築する費用は、Claudeでは請求額の23.1%、GPT系では9.3%を占めたという。差は5〜30分の中断に集中し、Claudeが15.2%、GPTが0.8%。原因は既定のキャッシュ有効期間(Claudeは5分、GPT-6.1 Solは最低30分)の違いだとしている。対策として、max_tokensを0にしたキープアライブ送信でClaudeのコーディング費用が正味8〜9%減った一方、セッション途中での1時間キャッシュへの切り替えはほぼ効果がなかったと報告。利用ログで中断後のキャッシュミスを点検するよう勧めている。</mlrss:summary>
-          <mlrss:pub-date>2026-12-01T16:27:59+00:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:0910c251439b881b2fc64627027cd32aa9230e4011b7249c528f01f0f69da26d" source-type="gmail" category="AI" anchor="false">
-          <mlrss:title>Anthropic、次期フロンティアモデルの事前学習を6週間以上延期</mlrss:title>
-          <mlrss:link>https://darioamodei.com/post/we-must-pace-the-frontier-part-2</mlrss:link>
-          <mlrss:summary>AnthropicのDario Amodei氏が、次期フロンティアモデルの事前学習開始を少なくとも6週間延期したと明らかにした。モデル重みのセキュリティ強化とアライメントの向上を優先するためで、11月に予定していた開始時期は1月にずれ込む。同時に公開したエッセイでは、再帰的自己改善への速度制限や、独立した試験、安全上の理由で政府が先端AI開発を一時停止できる権限など、AI法制に関する原則を提案した。フロンティアを前進させるモデルを次のモデルの能力向上に使うまで2週間待つ実験も行うという。一方、同社が安全性の誓約を弱めていると批判する声明に1000人以上の研究者・学者が署名したとも報じられている。</mlrss:summary>
-          <mlrss:pub-date>2026-12-01T07:34:31+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:0bb2fceb0d9e67597926ba579e56cb7b8377a78f1fb28539a64a1169d1db9221" source-type="gmail" category="Regulation" anchor="true">
-          <mlrss:title>OpenAIとAltman氏、超知能の賢さに段階的な上限を設けるよう提案</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-0bb2fceb0d9e6759</mlrss:link>
-          <mlrss:summary>OpenAIとSam Altman氏らが、超知能が人間と比べてどこまで賢くなれるかに上限を設けるべきだとする提案を発表した。上限は固定ではなく、安全対策への信頼の高まりと人間側の能力向上に応じて段階的に引き上げるとしており、一定の能力閾値を超える前にラボが準備状況を示す仕組みを想定する。最初の検証は人間がモデルの動作を確実に監視できるかに焦点を当てるという。Anthropicがペース調整の提案を出した数時間後の発表だった。報道では、具体的な閾値や政府の役割、執行主体には触れていない点が指摘されており、規制によって競争相手を締め出す動きだと反発する声も出ている。</mlrss:summary>
-          <mlrss:pub-date>2026-12-01T07:34:31+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:903756b44a170a1b5eaa41dab78ee3cda26361280e7bf62504e62388a6ae6085" source-type="gmail" category="AI" anchor="true">
-          <mlrss:title>Google、OpenRouterの支出額でAnthropicを上回り首位に　Gemini 4 Neonが牽引</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-903756b44a170a1b</mlrss:link>
-          <mlrss:summary>OpenRouterによると、同プラットフォームのユーザーによるGoogleモデルへの支出額が2026年に入って初めてAnthropicを上回り、Googleが支出総額でトップのモデル提供者になった。牽引役はGemini 4 Neonで、公開から12日で週間利用量が524%増の3.15Tトークンに達し、ソフトウェア実装用途では2位に入っている。試用目的の利用が多いとの見方もある一方、Anthropicが揺るぎないリードを持つという見方は見直すべきだとする研究者の意見も紹介されている。</mlrss:summary>
-          <mlrss:pub-date>2026-12-01T07:34:31+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:03a592185d7fb91f08ed61eb68e4f510df030355a4bab9968ce27572320844db" source-type="gmail" category="Product" anchor="false">
-          <mlrss:title>CursorがGrok Buildへ正式移行、全面書き直しで3〜10倍高速化</mlrss:title>
-          <mlrss:link>https://grok.com/news/cursor-is-now-grok-build</mlrss:link>
-          <mlrss:summary>SpaceXSI傘下のCursorが、最新版で正式にGrok Buildへ名称を移行した。あわせてゼロから書き直しを行い、従来比で3〜10倍高速になり、メモリ使用量も減ったとしている。既存のチャットやモデルは引き継がれ、大規模な作業向けのProjects機能や、複数のコーディングエージェントを同時に管理する再設計されたウィンドウ(オープンベータ)が追加された。APIもGrok APIに改名され、12月7日からはメンション用タグが@Buildに切り替わる。Grokというブランドはエンタープライズ製品に向かないのではと疑問視する開発者の声も出ている。</mlrss:summary>
-          <mlrss:pub-date>2026-12-01T07:34:31+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:244dc09a6e067e93d9b45a7a19c5a605d837782acd988c0788e7022fdd9ff8f7" source-type="gmail" category="Product" anchor="true">
-          <mlrss:title>Claude Code Projectsの公開ベータがTeam/Enterpriseに拡大</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-244dc09a6e067e93</mlrss:link>
-          <mlrss:summary>Anthropicが、Claude Codeの並列タスク管理機能Projectsの公開ベータをTeamおよびEnterpriseプランに拡大した。利用するには組織のOwnerが組織設定でProject coordinatorを有効化する必要がある。Projectsは1つの会話から作業を複数のスレッドに分割し、並列のクラウドセッションとして実行する仕組みである。また、モバイルからデスクトップ版を操作するClaude Dispatchは12月7日に終了し、同等の機能はProjects経由で提供されると伝えられている。国内では1日に32件のPRをデプロイした利用例も共有された。</mlrss:summary>
-          <mlrss:pub-date>2026-12-01T07:34:31+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:ffa735ccfb440622d3857664af856ddc48d7c552e7d37182bed5eace4cb58eff" source-type="gmail" category="Security" anchor="true">
-          <mlrss:title>Belfort、暗号化したまま推論するLLM「Bel-0」の研究プレビューを公開</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-ffa735ccfb440622</mlrss:link>
-          <mlrss:summary>ベルギーのスタートアップBelfortが、同社が初のエンドツーエンド暗号化LLMと位置づけるBel-0の研究プレビューを公開した。プロンプトは利用者の端末上で暗号化され、モデルが処理している間も、プロンプトと回答の双方が暗号化されたまま保たれると説明している。運営者自身もデータを読めない方式であり、データを見ないという約束やそれを担保するチップによる保護よりも一段上のAIプライバシーだとして、この課題への本格的な取り組みを評価する研究者の声が紹介されている。</mlrss:summary>
-          <mlrss:pub-date>2026-12-01T07:34:31+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:669ca7b21c269fbfbe1b6ac8553772a8e11fdb8141a38cb28b256353dc586fcc" source-type="gmail" category="AI" anchor="true">
-          <mlrss:title>NVIDIA先端GPUの複数年レンタル価格、数週間で30〜40%下落との報道</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-669ca7b21c269fbf</mlrss:link>
-          <mlrss:summary>The Informationの報道によると、NVIDIAの最先端サーバーチップの一部で、複数年契約のレンタル価格が数週間のうちに30〜40%下落したと推論プロバイダの幹部が述べた。下落が続いた場合、ハードウェア調達のために多額の借入を行ったクラウド事業者の経営を圧迫する可能性があるという。計算能力の余剰が、巨額のAI投資を支えてきた需要は尽きないという前提を揺さぶっているとも伝えられた。あわせて、NeocloudがGPUを入手する際にエンド顧客リストの提出を求められている実態も報じられている。</mlrss:summary>
-          <mlrss:pub-date>2026-12-01T07:34:31+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:62d5808c5ef2b4f03f9f1c318aabd5f2518c712538a42e1987b2620eeca9df50" source-type="gmail" category="Research" anchor="true">
-          <mlrss:title>AIがリーマン予想の解決に貢献、次の標的は生物学かをめぐる議論</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-62d5808c5ef2b4f0</mlrss:link>
-          <mlrss:summary>MIT Technology Reviewによると、Anthropicの数学者Levent Alpöge氏がClaudeを使ってリーマン予想の解決に取り組んだとされ、フィールズ賞受賞者のTimothy Gowers氏は数学史上の驚くべき瞬間だと評した。これを受けAI各社は生物学・創薬への応用を目標に掲げ、Anthropicは自前のウェットラボを設置し、OpenAIは10月に創薬パイプライン管理エージェントのOrchestra Bioを買収した。一方で同誌は、数学の結果は比較的速く検証できるのに対し、薬の有効性確認には治験に何年もかかると指摘する。Novartis CEOのVas Narasimhan氏は、開発期間を平均12年から8年に縮められる程度だろうと述べた。</mlrss:summary>
-          <mlrss:pub-date>2026-12-01T02:38:02+09:00</mlrss:pub-date>
         </mlrss:story>
       </mlrss:stories>
     </item>
