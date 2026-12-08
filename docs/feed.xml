@@ -6,7 +6,204 @@
     <description>Daily curated updates from selected mailing lists and RSS feeds.</description>
     <language>ja</language>
     <generator>Claude Code Routine + ml-rss-automation</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 22:11:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 22:11:30 +0000</lastBuildDate>
+    <item>
+      <title>ML &amp; RSS Digest 2026-12-08</title>
+      <link>https://coding-ixu.github.io/ml-rss-feed/#date-2026-12-08</link>
+      <guid isPermaLink="false">sha256:54c2f3e04a926cfcdc490f2ede6fe4a2c3a8ad10d1651f2d22f663060a26579b</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0900</pubDate>
+      <category>AI</category>
+      <category>Engineering</category>
+      <category>Other</category>
+      <category>Product</category>
+      <category>Regulation</category>
+      <category>Research</category>
+      <category>Security</category>
+      <category>Tools</category>
+      <description>2026-12-08 のニュース 23件（Gmail 17件 / RSS 6件）
+
+[AI]
+  📨 OpenAI幹部の発言:CFOは「スケーリング則は健在」、Pachocki氏は数か月内の事前学習の飛躍に言及
+  📨 OpenAI・Microsoft・Nvidia・Notion、Agent間でコンテキストを持ち運べる相互運用性の共同書簡に署名
+
+[Engineering]
+  📰 LLMの暗号研究利用を制限するのは誤り、ミシガン大の研究者が反対表明
+  📨 論文の再実装やOSSへのただ乗りを巡り開発者が議論
+  📰 GitHub「Copilot Fusion」が一般提供、コーディングAgent指標で首位かつコストは約3分の1
+  📰 OpenRouter「State of AI 2026」:トークン量は1年で25倍、オープンウェイト比率は78%に
+  📰 Knuth氏のクリスマス講義「ClaudeとThe Art of Computer Programming」参加記
+  📰 Ask HN:「燃え尽きた」AIで開発は速くなったのに注目を集めるのは難しくなったという悩み
+  📰 ローカルLLM開発は実用段階か:Qwen4 35BとGPTを実案件で比較
+
+[Other]
+  📨 業界短信:DoorDash漏洩は2.7億件超でAIツール使用、OpenAIが銃撃事件訴訟の棄却を申し立て、DeepSeekはオープン化見直しも
+
+[Product]
+  📨 Gemini 4が企業顧客を獲得とThe Information報道、APIにはSSDによる永続的な暗黙キャッシュを追加
+  📨 Meta Muse、EU27か国とスイスで提供開始しCarPlayにも対応
+  📨 Claude Enterprise、チャットごとにモデルを自動選択する「Auto」を一部でプライベートベータ
+
+[Regulation]
+  📨 EU AI Act、性的ディープフェイク生成AI(nudification)の禁止が適用開始 執行の難しさも浮き彫りに
+  📨 GPT-6.2 AstraとSolの公開遅延、原因はホワイトハウスによる公開前審査とThe Information報道
+  📨 AI減速論を巡る動き:Amodei氏が次期モデルの学習を延期、中国側は減速せずと反発、Slotkin議員は一時停止案
+
+[Research]
+  📨 CAIS、AI Agentの行動に責任を紐づける「Accountable Agents Framework」を提案
+  📨 Alpöge氏、Claudeを多用し数体上のabc予想やVojta予想などを証明したと報告
+  📨 ロボット学習の進展:Live imitationで17分の新タスク習得、Emboは35Bのヒューマノイド脳Cortexを公開
+
+[Security]
+  📨 AIによる暗号解析の波紋:NYTがAnthropicモデルの楕円曲線暗号の弱点発見を報道、NATOや銀行も対策急ぐ
+  📨 Cognition、AI Agentが本番アプリを攻撃して脆弱性を実証する「Devin Red Teaming」を公開
+
+[Tools]
+  📨 モデル・OSS短信:PLaMo 3 Translate API提供開始、speech.cppがCohere Transcribe 2.0に対応、Tinkerが値下げ
+  📨 Agent評価・開発の学習リソース:Andrew Ng氏のハーネス講座、KaggleとGoogleの評価講座、AutomationBench 1.5
+
+詳細: https://coding-ixu.github.io/ml-rss-feed/#date-2026-12-08</description>
+      <mlrss:target-date>2026-12-08</mlrss:target-date>
+      <mlrss:stories>
+        <mlrss:story uid-hash="sha256:b3060dc9dc5fb5f4b7a53936446e004bf8e45d44c1bafa756080ab48b41b06f7" source-type="gmail" category="Research" anchor="true">
+          <mlrss:title>CAIS、AI Agentの行動に責任を紐づける「Accountable Agents Framework」を提案</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-b3060dc9dc5fb5f4</mlrss:link>
+          <mlrss:summary>Center for AI Safetyが、オンラインで行動するAI Agentの責任の所在を明確にする枠組み「Accountable Agents Framework(AAF)」の論文を公開した。利用者(principal)がAgentをディレクトリに登録すると、ナンバープレートのような一意のAgent IDが発行され、通常は匿名性を保ちつつ、問題発生時には利用者を追跡できる。基盤モデルや提供元、利用者が許可した操作の範囲も検証可能にする。多くのサービスがAgentを一律に遮断している現状を変え、信頼できるAgent経済の基盤を作る狙いで、12月10日にウェビナーを予定している。</mlrss:summary>
+          <mlrss:pub-date>2026-12-08T23:35:40+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:e23bc119692d264eb8acdbf6dfa10966855a8e39e07140fa933851e195da59e8" source-type="rss" category="Engineering" anchor="false">
+          <mlrss:title>LLMの暗号研究利用を制限するのは誤り、ミシガン大の研究者が反対表明</mlrss:title>
+          <mlrss:link>https://web.eecs.umich.edu/~paulgrub/essay.html</mlrss:link>
+          <mlrss:summary>AIによる暗号解析の発見を受けて検討されている、暗号研究でのLLM利用制限に反対するエッセイ。筆者は、制限すれば発見された脆弱性の修正が妨げられ、フロンティアモデルを使える企業と使えない研究者の格差が広がると主張する。暗号解析と安全な設計は密接に結びついているため、攻撃を狙った規制が通常の学術研究にも及び、長期的には学術暗号学の衰退と、新しい暗号知識の政府・企業による独占を招くと懸念。研究者と共同で設計した限定的な安全策、独立したアクセス制度、ヘッジとしてのオープンウェイトモデルへの投資を提言している。</mlrss:summary>
+          <mlrss:pub-date>2026-12-08T19:57:30+00:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:0b23c20cd1ad013ece278f8788ccc8fb780d91e4bfc4c6604a69ac3eee10a03d" source-type="gmail" category="Security" anchor="true">
+          <mlrss:title>AIによる暗号解析の波紋:NYTがAnthropicモデルの楕円曲線暗号の弱点発見を報道、NATOや銀行も対策急ぐ</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-0b23c20cd1ad013e</mlrss:link>
+          <mlrss:summary>NYTによると、Anthropicのモデルが10月に楕円曲線暗号(ECC)の弱点を発見し、11月にはOpenAIもほぼ再現したという。影響はECCの弱い変種に限られるとみられ、先週のNSAの警告や暗号資産の売りの背景とされる。NATOのRutte事務総長は脅威を深刻に受け止めると述べ、各国政府や銀行、Bitcoin開発者が暗号の強化を急いでいる。AI Safety NewsletterはAnthropicが11月末に一部ポスト量子暗号の前提問題を理論上解くアルゴリズムを報告した点も整理。MIT Technology Reviewは、企業と政府の発信が「落ち着け」と「訓練ではない」で錯綜し、AI危機時の情報伝達の予行演習としては失敗だったと論評している。</mlrss:summary>
+          <mlrss:pub-date>2026-12-08T19:33:52+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:a57413b01d909ef83303b6ac4574d4668021a1745a58dd4f5c59ab0751e83f22" source-type="gmail" category="Research" anchor="true">
+          <mlrss:title>Alpöge氏、Claudeを多用し数体上のabc予想やVojta予想などを証明したと報告</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-a57413b01d909ef8</mlrss:link>
+          <mlrss:summary>リーマン予想の証明で注目されたAnthropicのLevent Alpöge氏が、匿名の同僚とともにClaudeを非常に多く使い、数体上のabc予想、有効版Roth、有効版Mordell、Vojta予想など数論の難問を新たに解いたと報告した。現時点で公開されているのは定理の主張のみで、証明は近く公開するとしている。数学でのAnthropicの存在感は社内モデルよりAlpöge氏個人の力によるとの見方も出ており、各ラボの数学力を巡る議論が起きている。一方で、学術界の数学者はフロンティアモデルを十分に使えない格差があるとの指摘もある。</mlrss:summary>
+          <mlrss:pub-date>2026-12-08T19:33:52+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:841b96f163aee37c7e46d90ea60e23aa941257591c3b6941665f39deac98d3fc" source-type="gmail" category="AI" anchor="true">
+          <mlrss:title>OpenAI幹部の発言:CFOは「スケーリング則は健在」、Pachocki氏は数か月内の事前学習の飛躍に言及</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-841b96f163aee37c</mlrss:link>
+          <mlrss:summary>OpenAIのCFOが、スケーリング則は驚くほど維持されておりX上の悲観論は誤りだと述べたと話題になっている。同社にとっての大きな変化は自社チップへの投資だとし、2026年第4四半期も成長しているとされる。また、チーフサイエンティストのJakub Pachocki氏は、最近の数学的発見に似た根本的な突破が事前学習でも数か月内に起こり得ると語り、AIがすでに人間が思いつかなかった研究案を出して自身の開発に貢献していると述べた。いずれも発言ベースで、具体的な裏付けは示されていない。</mlrss:summary>
+          <mlrss:pub-date>2026-12-08T19:33:52+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:256204876dd825322a1255748e3726398bf5be7bfda972bb09e931337a78a7a0" source-type="gmail" category="Tools" anchor="true">
+          <mlrss:title>モデル・OSS短信:PLaMo 3 Translate API提供開始、speech.cppがCohere Transcribe 2.0に対応、Tinkerが値下げ</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-256204876dd82532</mlrss:link>
+          <mlrss:summary>Preferred Networksは翻訳特化LLM「PLaMo 3 Translate」のAPI提供を開始した。100万トークンあたり入力66円・出力275円で、提供開始から2か月は無償、送信データは学習に使わない。ggml製のspeech.cpp v0.14.0は、日本語を含む14言語対応のCohere Transcribe 2.0(2B/nano 450M)に対応し、単語単位のタイムスタンプも出力できる。UnslothはQwen4 35BのMTPモジュール更新に対応し、ドラフト2以上で15〜20%高速化。Tinkerは効率化に伴い推論・学習価格を引き下げた。動画を多言語に吹き替えるOSS「hukikae」もMITライセンスで公開された。</mlrss:summary>
+          <mlrss:pub-date>2026-12-08T19:33:52+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:721f6422f42e67d5edd830d4f42da6b20e5458a137273a083012a233c0dc09e8" source-type="gmail" category="Research" anchor="true">
+          <mlrss:title>ロボット学習の進展:Live imitationで17分の新タスク習得、Emboは35Bのヒューマノイド脳Cortexを公開</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-721f6422f42e67d5</mlrss:link>
+          <mlrss:summary>Chelsea Finn氏らが、ロボットの方策をゼロから数十分で学習する手法「Live imitation」を発表した。方策を非同期でできるだけ速く更新し、最新の方策に人が介入するだけのシンプルな仕組みで、マッチを擦るタスクでは17分で成功率75%の方策を得たという。論文とコードも公開されている。また、Dreamerの開発者らが設立したEmboは、35Bパラメータのヒューマノイド用脳「Cortex」が未来を想像して行動を選ぶ世界モデル内部の様子を公開した。</mlrss:summary>
+          <mlrss:pub-date>2026-12-08T19:33:52+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:1452ac6ce9e27f8c0eb7e554acf7b2bafa04981a2abbca101dd63d38268e7c1f" source-type="gmail" category="Engineering" anchor="true">
+          <mlrss:title>論文の再実装やOSSへのただ乗りを巡り開発者が議論</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-1452ac6ce9e27f8c</mlrss:link>
+          <mlrss:summary>研究成果のOSS公開や論文の再実装を巡る議論が開発者の間で広がっている。海外では、自分たちの成果がこの1年で「vibe-ripping」され、オープンソースでの事業が難しくなったため研究のライブ配信を止めたという投稿に共感が集まった。国内では、論文で公開された情報を再実装しただけで「勝手なオープンソース化」と批判されたことに対し、論文とは何かという疑問の声が上がっている。AIによるコード生成の普及で、公開と保護のバランスが改めて問われている。</mlrss:summary>
+          <mlrss:pub-date>2026-12-08T19:33:52+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:894dc20029685b7de011697363963a260b72444943f343a72c37d507a89e21b1" source-type="gmail" category="AI" anchor="false">
+          <mlrss:title>OpenAI・Microsoft・Nvidia・Notion、Agent間でコンテキストを持ち運べる相互運用性の共同書簡に署名</mlrss:title>
+          <mlrss:link>https://interoperable-context.org/letter</mlrss:link>
+          <mlrss:summary>OpenAI、Microsoft、Nvidia、Notionが、AI Agent間でユーザーのコンテキストを移行できるようにする共同書簡に署名した。対象はナレッジベース、Skillやプラグイン、指示、Agentが作成した文書などで、会話履歴やパーソナライズのための記憶、各社のモデル内部情報は対象外とされる。MCPを含む既存の4つの標準を土台にする計画だが、MCPを作ったAnthropicやGoogleは参加していない。期限やマイルストーンは示されておらず、現時点では約束の段階にとどまる。</mlrss:summary>
+          <mlrss:pub-date>2026-12-08T19:32:52+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:452b6984b0606f78f6974b4cdbaa703792ba7a2e1a5fba5acae90cb87baf0e0d" source-type="gmail" category="Other" anchor="true">
+          <mlrss:title>業界短信:DoorDash漏洩は2.7億件超でAIツール使用、OpenAIが銃撃事件訴訟の棄却を申し立て、DeepSeekはオープン化見直しも</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-452b6984b0606f78</mlrss:link>
+          <mlrss:summary>Have I Been Pwnedによると、DoorDashの情報漏洩で2.73億件超のメールアドレスが流出し、同社は攻撃者がAIツールを使ったと説明した。OpenAIは2月の学校銃撃事件を巡る訴訟について、警察に通報する法的義務はなかったとして棄却を求めた。Nvidiaが2020年のMellanox買収承認の条件として中国当局と非公開の合意を結んでいたとの報道も注目を集めている。DeepSeekはリスクが大きい場合はモデルをオープンにしない可能性を表明。弱い暗号の発見・置換を支援するQIZ Securityは1900万ドルを調達し、Amazonはオープンウェイトモデル「Ergo」を発表した。</mlrss:summary>
+          <mlrss:pub-date>2026-12-08T19:32:52+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:cedd67d65551f4459f123c96ee9578d616fcef08e1471291af2a6f326517a990" source-type="gmail" category="Security" anchor="true">
+          <mlrss:title>Cognition、AI Agentが本番アプリを攻撃して脆弱性を実証する「Devin Red Teaming」を公開</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-cedd67d65551f445</mlrss:link>
+          <mlrss:summary>Cognitionは、AI Agentが企業の稼働中アプリケーションを攻撃し、脆弱性を実証したうえで修正コードまで提案する「Devin Red Teaming」を公開した。ほかのツールでは、Cursorのクラウドエージェントがチームメイトによる実行中AgentへのSlackやJiraからの指示に対応し、ElevenLabs Flowsはマルチトラックの動画編集やテキスト記述からの音声作成に対応した。コーディングAgentのテストの抜けを、Agentにわざとコードを壊させて検出するミューテーションテストの活用法も紹介されている。</mlrss:summary>
+          <mlrss:pub-date>2026-12-08T19:32:52+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:217823c4276131dd374e15fce8df9ccf8ba9cda1465318a2e170dde5e2c42587" source-type="rss" category="Engineering" anchor="false">
+          <mlrss:title>GitHub「Copilot Fusion」が一般提供、コーディングAgent指標で首位かつコストは約3分の1</mlrss:title>
+          <mlrss:link>https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</mlrss:link>
+          <mlrss:summary>GitHubは、エージェント型コーディングの各ターンでモデル、ワークフロー、推論量を自動選択する「Copilot Fusion」を全Copilotプランで一般提供した。Standard、High、Maxの3段階があり、Maxは大規模リファクタリングなど長い作業向け。独立評価のArtificial Analysis Coding Agent IndexではFusion Maxが17エージェント中1位(スコア60)で、タスクあたりのコストはClaude Code(Opus 5.5 max)の約3分の1とされる。Terminal-Bench 4.1では71.2%を解決した。12月31日まで有料プランはモデル費用が30%割引となる。</mlrss:summary>
+          <mlrss:pub-date>2026-12-08T17:50:55+00:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:d8a67b72494df928d3dd9fd93d24593b46babc3066f9d19967bdf8921918de40" source-type="rss" category="Engineering" anchor="false">
+          <mlrss:title>OpenRouter「State of AI 2026」:トークン量は1年で25倍、オープンウェイト比率は78%に</mlrss:title>
+          <mlrss:link>https://openrouter.ai/state-of-ai/2026</mlrss:link>
+          <mlrss:summary>OpenRouterが年次レポートを公開した。総トークン量は1年で127兆から3.13京へ約25倍に増え、11月最終週には週250兆に達した。Agent経由のAPIキーによるトークンは前年12月の19%から11月には79%に拡大。オープンウェイトモデルがトークンの78%を占める一方、支出の約4分の3は依然クローズドモデルが占める。有料トークンの平均単価は100万トークンあたり0.88ドルから0.14ドルへ84%低下した。10月のトークンの82%は公開3か月未満のモデルに向かい、推論プロバイダ数は65から108に増えた。</mlrss:summary>
+          <mlrss:pub-date>2026-12-08T17:00:16+00:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:38fd7889faec7b333e47d8c04698c8b6111622595c48590681b47b6dbec1ba93" source-type="gmail" category="Regulation" anchor="true">
+          <mlrss:title>EU AI Act、性的ディープフェイク生成AI(nudification)の禁止が適用開始 執行の難しさも浮き彫りに</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-38fd7889faec7b33</mlrss:link>
+          <mlrss:summary>欧州委員会は、同意のない性的・親密なコンテンツや児童性的虐待素材を生成するAIシステムに対するAI Actの禁止が12月2日から適用されたと発表した。違反には最大3500万ユーロまたは世界売上高の7%の制裁金が科され得る。委員会はDSAに基づきGoogle Play、App Store、Google検索、Metaに情報提供を要請。ただし初日時点で人気のnudificationサイト10件中9件がアクセス可能だったとの調査もあり、規制当局が未設置の加盟国もある。AI生成テキストの透かし検出義務についても、各社の検出ツールは短文で精度が低いと報じられた。</mlrss:summary>
+          <mlrss:pub-date>2026-12-08T16:56:37+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:d54289e6f378d4a57ed1af07914251a8be474fe5dd3c5c283afe62617a2210d0" source-type="rss" category="Engineering" anchor="false">
+          <mlrss:title>Knuth氏のクリスマス講義「ClaudeとThe Art of Computer Programming」参加記</mlrss:title>
+          <mlrss:link>https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end</mlrss:link>
+          <mlrss:summary>Donald Knuth氏が12月に行った恒例のクリスマス講義「Claude and The Art of Computer Programming」の参加記。Knuth氏はかつてLLMに懐疑的で、チャットボットの誤答を収集していたが、2026年5月以降、AIが見つけたTAOCPの誤り報告が殺到して2.56ドルの懸賞を一時停止し、章末の未解決問題にもAIが答え始めたという。筆者は講義終盤に居眠りしてしまったと告白しつつ、Knuth氏の老いと分野の急速な変化について考察している。実際のKnuth氏は悲しげというより前向きに見えたとしている。</mlrss:summary>
+          <mlrss:pub-date>2026-12-08T14:48:53+00:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:5868e30b3846c7921cdf3c7726990a7be91e880cce530acce7f604d118368eab" source-type="rss" category="Engineering" anchor="false">
+          <mlrss:title>Ask HN:「燃え尽きた」AIで開発は速くなったのに注目を集めるのは難しくなったという悩み</mlrss:title>
+          <mlrss:link>https://news.ycombinator.com/item?id=50808749</mlrss:link>
+          <mlrss:summary>AIで作業が加速し以前より速く作れるようになった一方、アイデアの注目や配布を得ることが難しく無意味に感じて燃え尽きたという投稿。回答では、自己価値を仕事から切り離す、時間外に働かないなどの境界を設ける、運動や自然、オフラインの趣味で生活のバランスを取り戻すといった助言が多かった。AIによる雇用不安を挙げる声も多く、自分で制御できることに集中する、地域や自分のために作るといった提案がある一方、経済的な圧力は現実だとの指摘もある。AIの変化の速さと常時接続のツールが疲弊の原因との声や、深刻な場合はセラピーを勧める意見も見られた。</mlrss:summary>
+          <mlrss:pub-date>2026-12-08T14:25:02+00:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:62d0b9b4affd7929c55f84b33888c38b954fafdeafeddc96cd59db4c07c9075f" source-type="rss" category="Engineering" anchor="false">
+          <mlrss:title>ローカルLLM開発は実用段階か:Qwen4 35BとGPTを実案件で比較</mlrss:title>
+          <mlrss:link>https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/</mlrss:link>
+          <mlrss:summary>筆者は独自コードの保護、トークンコストの上昇、大手AI企業への依存を避けるため、ローカルLLMでの開発を検証した。フロントエンドとバックエンドにまたがるタスクで、ローカルのQwen4 35B A3BとCopilot経由のGPTを比較したところ、計画の速度と質はほぼ同等だったが、Qwen4は一部のセキュリティ対策を欠いた。実装では修正指示がGPTの4回に対しQwen4は約10回必要で、暗黙の要件の推測が苦手だった。要件を詳しく書けばローカルモデルでも代替でき、計画はGPT、実装はQwen4に分担すればトークン費用を約8割削減できると結論づけている。</mlrss:summary>
+          <mlrss:pub-date>2026-12-08T11:43:29+00:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:37ebcc52aefdac118989afadc7a2dbcd138e44cbe2a91f2915693d3579515469" source-type="gmail" category="Regulation" anchor="true">
+          <mlrss:title>GPT-6.2 AstraとSolの公開遅延、原因はホワイトハウスによる公開前審査とThe Information報道</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-37ebcc52aefdac11</mlrss:link>
+          <mlrss:summary>GPT-6.2 AstraとSolの公開が1週間遅れたのは、OpenAIの開発の遅れではなく、政府による公開前のモデル審査が理由だったとThe Informationが報じた。先端モデルの審査を担うホワイトハウスの部署は職員約10人で常任のトップが不在、さらに少なくとも2人が退職予定とされ、人手不足が指摘されている。AIを使ったサイバー攻撃への不安が高まる中、公開前審査が実際にリリース日程を左右し始めていることを示す事例となった。</mlrss:summary>
+          <mlrss:pub-date>2026-12-08T07:34:09+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:800ce31dc2e094499a8e7315bb202011da181ceab94cdab10b11b2dce1330062" source-type="gmail" category="Regulation" anchor="true">
+          <mlrss:title>AI減速論を巡る動き:Amodei氏が次期モデルの学習を延期、中国側は減速せずと反発、Slotkin議員は一時停止案</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-800ce31dc2e09449</mlrss:link>
+          <mlrss:summary>AnthropicのDario Amodei氏はエッセイ「We Must Pace the Frontier, Part 2」で減速を訴え、次期モデルの学習を少なくとも6週間遅らせたと表明した一方、完全な停止は非現実的とした。Bloombergによれば、同氏は中国の同意がなくても世界的な減速は現実的だと述べたが、中国の有力者はAIの発展が最優先で制限は課さないと明言している。米国ではSlotkin上院議員が、フロンティア開発やデータセンター建設、対中先端チップ販売の一時停止を含む計画を提案した。規制で競合を縛る狙いだとの批判も出ている。</mlrss:summary>
+          <mlrss:pub-date>2026-12-08T07:34:09+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:6440f68fd20dfdf9f2fa61bead5be37505973dae5e8bf4961ba10ece33749fbf" source-type="gmail" category="Product" anchor="true">
+          <mlrss:title>Gemini 4が企業顧客を獲得とThe Information報道、APIにはSSDによる永続的な暗黙キャッシュを追加</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-6440f68fd20dfdf9</mlrss:link>
+          <mlrss:summary>GoogleのGemini 4モデル群が企業顧客を獲得し、AnthropicやOpenAIとの競争に復帰しつつあるとThe Informationが報じた。数か月前は脱落視されていたが、企業向けではなお挽回すべき差が大きいとされる。開発者向けには、Gemini 4モデルのAPIにSSDを使った永続的な暗黙キャッシュが追加され、キャッシュヒット率は多くの場合で10%以上改善、11月29日以降キャッシュミスはほぼ半減したという。Logan Kilpatrick氏の投稿を機にNano Banana 3の公開が近いとの観測も広がっている。</mlrss:summary>
+          <mlrss:pub-date>2026-12-08T07:34:09+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:df891885334c2f1034f65031288a3645a2c9e7ba0f1a69aa4106530017c7dd33" source-type="gmail" category="Product" anchor="true">
+          <mlrss:title>Meta Muse、EU27か国とスイスで提供開始しCarPlayにも対応</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-df891885334c2f10</mlrss:link>
+          <mlrss:summary>MetaのパーソナルAI Agent「Muse」が、EU27か国とスイスで提供を開始した。9月の米国ローンチから約3か月で、米国、カナダ、英国に続き欧州にも広がった形となる。あわせてCarPlayでの音声対話に対応し、Muse向け初の専用デバイス「Muse Charm」の販売も発表された。Metaは、Museの会話や仮想マシン内のデータを広告システムと共有しない方針を改めて示しており、プライバシー規制の厳しい欧州での展開に配慮している。</mlrss:summary>
+          <mlrss:pub-date>2026-12-08T07:34:09+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:2757931499011dbc71f0f7987fdba3e4d93623033340fa25f2912635e73abe75" source-type="gmail" category="Product" anchor="true">
+          <mlrss:title>Claude Enterprise、チャットごとにモデルを自動選択する「Auto」を一部でプライベートベータ</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-2757931499011dbc</mlrss:link>
+          <mlrss:summary>一部のClaude Enterpriseアカウントで、新しいモデルルーター「Auto」がプライベートベータとして提供されているとTestingCatalogが報じた。新しいチャットごとにOpusやSonnetなどへ自動で振り分ける機能とされる。あわせて、Web版とデスクトップアプリのサイドバー刷新や、タブ付きの新しいArtifactブラウザも準備中と伝えられている。モデルは自分で選ぶので不要だとするヘビーユーザーからの声も出ている。</mlrss:summary>
+          <mlrss:pub-date>2026-12-08T07:34:09+09:00</mlrss:pub-date>
+        </mlrss:story>
+        <mlrss:story uid-hash="sha256:e167be72f357a2fc19ab0ac37399993f9c2b0d103ab28482cd07e2e1d27ea276" source-type="gmail" category="Tools" anchor="true">
+          <mlrss:title>Agent評価・開発の学習リソース:Andrew Ng氏のハーネス講座、KaggleとGoogleの評価講座、AutomationBench 1.5</mlrss:title>
+          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-e167be72f357a2fc</mlrss:link>
+          <mlrss:summary>Andrew Ng氏が、Agentハーネス構築の基礎を学ぶ短期講座「Agent Harness Engineering」を公開した。Coding Agentに指示してハーネスを作るPractice Build環境が付属する。KaggleではGoogleと共同の「5-Day AI Evaluation Intensive Course」が始まり、Agent向けの再現性あるevalsを本番レベルまで構築する内容となっている。またZapierのAutomationBench 1.5がKaggle上で公開され、複数アプリにまたがる100件の実ワークフローでAIの業務遂行能力を1.0より厳しく採点する。Hugging FaceのHarness LeaderboardにはCopilot CLIなど3種が追加され、Copilot CLIが首位タイとなった。</mlrss:summary>
+          <mlrss:pub-date>2026-12-08T07:34:09+09:00</mlrss:pub-date>
+        </mlrss:story>
+      </mlrss:stories>
+    </item>
     <item>
       <title>ML &amp; RSS Digest 2026-12-07</title>
       <link>https://coding-ixu.github.io/ml-rss-feed/#date-2026-12-07</link>
@@ -1181,272 +1378,6 @@
           <mlrss:link>https://press.airstreet.com/p/the-post-training-era-of-biology</mlrss:link>
           <mlrss:summary>Air Street Pressが、投資先Profluentの新しいプレプリントを解説した。タンパク質言語モデルに1ラウンド分の実験結果(数百件)を与えて事後学習し、複数の性質を同時に改善する設計を提案させる手法で、6つのタンパク質ファミリー・13課題すべてで2回目の設計群が1回目を上回ったという。抗体では臨床薬に対し7指標中7つ(dupilumab)、6つ(secukinumab)を改善。所要期間は合成と実験を含め12〜18週とされる。同社は設計ツールDesign Studioを招待制のプレビューとして公開する。</mlrss:summary>
           <mlrss:pub-date>2026-12-03T02:59:50+09:00</mlrss:pub-date>
-        </mlrss:story>
-      </mlrss:stories>
-    </item>
-    <item>
-      <title>ML &amp; RSS Digest 2026-12-02</title>
-      <link>https://coding-ixu.github.io/ml-rss-feed/#date-2026-12-02</link>
-      <guid isPermaLink="false">sha256:88f97289bd57758df91a3f492731127bfcdd7eaa3a82fd7cf47a4d210575d0eb</guid>
-      <pubDate>Wed, 02 Dec 2026 08:00:00 +0900</pubDate>
-      <category>AI</category>
-      <category>Engineering</category>
-      <category>Funding</category>
-      <category>Other</category>
-      <category>Product</category>
-      <category>Regulation</category>
-      <category>Research</category>
-      <category>Security</category>
-      <category>Startup</category>
-      <category>Tools</category>
-      <description>2026-12-02 のニュース 32件（Gmail 28件 / RSS 4件）
-
-[AI]
-  📨 NVIDIA、コーディングエージェント向けモデル「Nemotron 4 Super」を発表
-  📨 Amazon、1.1兆パラメータのオープンウェイトモデル「Ergo」を公開
-  📨 SpaceXSIとTesla SI、リアルタイム画面操作モデル「Groktimus」を公開
-
-[Engineering]
-  📰 WireGuard、耐量子対応とWireGuard v2の検討状況を作者が説明
-  📰 「権利モンスター」:AIに人格権を認めることの法的・倫理的・科学的問題を論じる論文
-  📰 Dwarkesh Patel氏「AnthropicとOpenAIは社内の非公開モデルを一般公開すべき」
-  📨 DeepSeek、Huawei Ascend 950DT向け推論エンジンをオープンソース化
-  📨 Algomatic、会議の文字起こし・話者分離モデルをローカル環境で比較
-  📰 AI導入は組織設計の問題である:強制ではなく段階的な定着を
-  📨 NVIDIAとCerebras、分離型推論で複数年の戦略提携
-  📨 NVIDIAとSpaceX、軌道上データセンター向け基盤「Kyber Galaxy」を発表
-  📨 AWS、SRAMのみで構成したデコード特化チップ「Trainium3 SR」を投入
-
-[Funding]
-  📨 OpenAI、評価額1.25兆ドルでの200億ドル調達が難航との報道
-
-[Other]
-  📨 Steam Next Fest中止やPerplexity Computerの新機能など、その他の動き
-  📨 SmarterX週次まとめ:Tidalの完全AI生成楽曲禁止、SpaceXとTeslaの統合交渉報道など
-
-[Product]
-  📨 Anthropic、Apple Watch版Claudeアプリを公開
-  📨 Sakana AI、初のモバイルアプリをiOS・Android向けに公開
-  📨 Meta、AI端末「Muse Charm」を299ドルで米国発売
-  📨 Gemini API、2.5 Flashも非推奨に　Gemini 4の導入価格も終了
-  📨 AWS、Claudeを顧客データセンター内で提供へ　エージェント統制機能も発表
-
-[Regulation]
-  📨 Jensen Huang氏、Nvidia製チップの中国への密輸を初めて認める
-  📨 米議会がエネルギー許認可法案を可決、学校でのGemini利用をめぐる訴訟も
-
-[Research]
-  📨 Prior Labs、表データ向け基盤モデル「TabPFN-4」を公開
-  📨 非同期RLVRでサンプラー側を学習対象にする新手法、LLM任せの評価への警鐘も
-  📨 White Circleの事後学習コンペ「HALO」、計算資源を500万ドル規模に拡大
-  📨 Hugging Face「State of Open Source AI」公開、公開モデルは300万超
-  📨 Google、細胞の薬剤反応を予測するオープンモデル「CellGemma」を公開
-
-[Security]
-  📨 GPT-6.2 Astraが英AISIの最難関サイバー演習を突破、OpenAIはGPT-6.2 Cyberを発表
-  📨 The AI Report見出し:Hugging Face上のモデルにマルウェア混入との報告など
-
-[Startup]
-  📨 Tacit、無音の口の動きでAIに入力するヘッドホンを発表　9,350万ドル調達
-
-[Tools]
-  📨 Claude Code、1Mモデルの自動圧縮を約400Kに変更　Codexは連日の利用枠リセット
-  📨 Kaggle、1プロンプトで3D FPSを作らせて比べる「FPS Arena」を公開
-
-詳細: https://coding-ixu.github.io/ml-rss-feed/#date-2026-12-02</description>
-      <mlrss:target-date>2026-12-02</mlrss:target-date>
-      <mlrss:stories>
-        <mlrss:story uid-hash="sha256:9b55ba02c861aaad995f7178acdeccff4f5399412ff494d9f1c8988b743ff2cc" source-type="gmail" category="Regulation" anchor="true">
-          <mlrss:title>Jensen Huang氏、Nvidia製チップの中国への密輸を初めて認める</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-9b55ba02c861aaad</mlrss:link>
-          <mlrss:summary>NvidiaのJensen Huang CEOが、自社チップの中国への密輸があったことを初めて認めた。これまで同氏は流出の指摘を繰り返し退けていた。米下院委員会での証言では、個人的に重大な過ちを犯したと述べる一方、中国の情報機関との関係が疑われるAlice Huang氏に機微な情報を共有したことはないと否定した。規制対象のチップが同氏に関連する企業で見つかったとの報道もあり、議員からは「意図的な見て見ぬふり」との批判や調査を求める声が出ている。MIT Technology Reviewは、商務省の新規則と合わせてオープンソースAIへの圧力になり得ると指摘している。</mlrss:summary>
-          <mlrss:pub-date>2026-12-02T22:09:30+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:918833a676c1e254ea0f755721efcb332b9ae05c76621214487e6f107e6bf74f" source-type="gmail" category="Regulation" anchor="true">
-          <mlrss:title>米議会がエネルギー許認可法案を可決、学校でのGemini利用をめぐる訴訟も</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-918833a676c1e254</mlrss:link>
-          <mlrss:summary>米議会が包括的なエネルギー許認可法案を可決した。電力コストの上昇とAIによる需要増への対応を狙うもので、エネルギーインフラの建設手続きを変える内容だが、環境団体は環境保護を弱めると批判している。別件では、子ども用Chromebookに搭載されたAIをめぐり保護者がGoogleを提訴し、授業でGeminiを使うかどうかを親が決められるよう求めていると報じられた。司法の場では、質問をAIに入力して回答を読み上げた弁護士を連邦判事が戒め、自身の法廷での口頭弁論中のAI使用を禁じた。いずれも報道ベースの情報である。</mlrss:summary>
-          <mlrss:pub-date>2026-12-02T22:09:30+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:6e3083b7d2988251e5d7c6ba94033ef683b713428ba0440aeceeb3bc62006a75" source-type="rss" category="Engineering" anchor="false">
-          <mlrss:title>WireGuard、耐量子対応とWireGuard v2の検討状況を作者が説明</mlrss:title>
-          <mlrss:link>https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</mlrss:link>
-          <mlrss:summary>WireGuardの作者Jason A. Donenfeld氏がメーリングリストに投稿し、AIを使った数学上の進展が暗号の安全性に影響し得るとの最近の議論を把握しており、プロジェクトとして対応を計画していると述べた。現時点の対策として、256ビットの事前共有鍵(PSK)をオフラインで安全に共有する方法と、既存のトンネル内で耐量子鍵交換を実行して結果をPSKとして設定する方法を挙げ、どちらも当面は有効だとしている。プロトコル更新版「WireGuard v2」の調査を始めたことも明かしたが、現行の耐量子プリミティブでWireGuardの特性を保つ設計は難しい課題だとしている。</mlrss:summary>
-          <mlrss:pub-date>2026-12-02T21:26:00+00:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:a0c6513c96a51a15d239253fb0417ba9826b014a615db177bd62d61ec1348bca" source-type="rss" category="Engineering" anchor="false">
-          <mlrss:title>「権利モンスター」:AIに人格権を認めることの法的・倫理的・科学的問題を論じる論文</mlrss:title>
-          <mlrss:link>https://therightsmonster.org/</mlrss:link>
-          <mlrss:summary>Erik Hoel氏(Bicameral Labs)とAnthony Aguirre氏(Future of Life Institute)によるワーキングペーパー。最先端AIに人格を認めることは正当化できず、人間の力を奪う「権利モンスター」を生みかねないと主張する。自然人としての人格の基礎は意識にあるとしたうえで、現行のLLMは構造上、意識を持つ可能性が低いと論じる。法人格についても、AIだけで運営される企業が責任を回避する入り口になり得ると警告している。提言として、機械のみの法人の制限、AIに対する自然人の管理と説明責任の義務付け、AIエージェントの登録制などを挙げている。</mlrss:summary>
-          <mlrss:pub-date>2026-12-02T20:55:39+00:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:07068294d16df975af4d7ff8700312af1ab5e43b69839613ee0c44d6c9197c5b" source-type="rss" category="Engineering" anchor="false">
-          <mlrss:title>Dwarkesh Patel氏「AnthropicとOpenAIは社内の非公開モデルを一般公開すべき」</mlrss:title>
-          <mlrss:link>https://www.dwarkesh.com/p/no-internal-external-gap</mlrss:link>
-          <mlrss:summary>Dwarkesh Patel氏の論考。新モデルを後継モデルの開発に使う前に待機期間を置くというDario Amodei氏の提案を修正し、その期間中はモデルを一般公開し、公開から90日以上経つまで後継開発に使わないことを求める。公開できないほど危険なモデルなら、それを自己改良に使うほうがさらに危険だと主張し、実世界での利用こそが現状で最良のアラインメント検証になるとする。社内外のモデル格差が広がれば権力集中を招くとも警告し、公開の保証は開発競争で2番手になることの代償を下げ、無謀な競争の動機を弱めると論じている。</mlrss:summary>
-          <mlrss:pub-date>2026-12-02T20:28:54+00:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:374db1c7b1a782c415caeab9aec1e3437ef7035c3a61fb0af72f6742f4d75900" source-type="gmail" category="Product" anchor="true">
-          <mlrss:title>Anthropic、Apple Watch版Claudeアプリを公開</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-374db1c7b1a782c4</mlrss:link>
-          <mlrss:summary>AnthropicがApple Watch向けのClaudeアプリを初めて公開した。音声モードを中心とした設計で、新しい会話の開始や最近のチャットの再開ができる。初期設定を済ませた後は、iPhoneが手元になくてもWi-Fiまたはセルラー通信で単体利用できる。対応はwatchOS 26以降で、無料プランでも利用可能。エージェントへの指示を手首から出す用途を想定し、Apple Watchの購入を検討するという声も出ている。同日にはMetaのAI専用端末Muse Charmも発売されており、スマートフォン以外の機器からAIアシスタントを呼び出す手段が相次いで登場している。</mlrss:summary>
-          <mlrss:pub-date>2026-12-02T19:33:53+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:3cda18f0afd9ae58e156572780ffe08f782ba2fbe5dfbd6dfc4a70cfac1b8632" source-type="gmail" category="Tools" anchor="true">
-          <mlrss:title>Claude Code、1Mモデルの自動圧縮を約400Kに変更　Codexは連日の利用枠リセット</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-3cda18f0afd9ae58</mlrss:link>
-          <mlrss:summary>Claude Codeで、多くの1Mコンテキストモデルの自動圧縮(オートコンパクト)が、既定で約400Kトークン時点で実行されるようになった。-p実行やSDK経由も対象となる。1Mの窓を維持したい場合は /autocompact 1m または /config で設定を変更できる。長時間セッションの利用量を節約する狙いだが、圧縮時は会話全体が要約に置き換わる点への注意が呼びかけられている。一方OpenAIのCodexでは、予告されていた全ユーザーの利用枠リセットの反映が完了し、翌日も時刻を定めずに再度リセットすると担当者が告知した。</mlrss:summary>
-          <mlrss:pub-date>2026-12-02T19:33:53+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:193c1f2a8384866b1ac1c8e9ea47fdb1648cb31bea9bd2c552acbece1fd6f20f" source-type="gmail" category="Product" anchor="true">
-          <mlrss:title>Sakana AI、初のモバイルアプリをiOS・Android向けに公開</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-193c1f2a8384866b</mlrss:link>
-          <mlrss:summary>Sakana AIが同社初のモバイルアプリをiOSとAndroid向けに公開した。11月にベータテスターを募集していたもので、日本・米国など計8地域で無料で利用できる。同社のモデルFuguやNamazuに対応し、HTMLアーティファクトの表示もサポートする。今後はSawaraにも対応する予定とされる。同社のhardmaru氏は今回の版を「v1」と位置付け、今後の機能追加を予告している。利用者からは現状はチャット機能が中心ではないかとの声も出ている。前日に正式提供が始まった企業向けAPI基盤に続き、一般利用者向けの接点を広げる動きとなる。</mlrss:summary>
-          <mlrss:pub-date>2026-12-02T19:33:53+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:f204ecb710888ba9475bb03203850fc2fe551c39ca5c0bd136ed74c5bf7535be" source-type="gmail" category="AI" anchor="true">
-          <mlrss:title>NVIDIA、コーディングエージェント向けモデル「Nemotron 4 Super」を発表</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-f204ecb710888ba9</mlrss:link>
-          <mlrss:summary>NVIDIAがGTC Washington D.C.で、コーディングと企業向けエージェントを想定したオープンモデル「Nemotron 4 Super」を発表した。提供は2027年初頭の予定。5倍の高速化に加え、Nemotron Coalition由来のサイバーセキュリティなどの知識を備えるとされ、数日から数週間にわたって動作する長時間エージェントを支えるモデルと位置付けられている。あわせてNemotron 3.5 Decisionや、オープンモデルを評価する「Model Risk Bench」も発表された。エージェントが呼び出すツールの高速化や権限管理の強化に関する発表も含まれていたと伝えられている。</mlrss:summary>
-          <mlrss:pub-date>2026-12-02T19:33:53+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:6635924bdd7b607aae186a930650798448385e88d57a042e185da18d02f680b3" source-type="gmail" category="Research" anchor="true">
-          <mlrss:title>Prior Labs、表データ向け基盤モデル「TabPFN-4」を公開</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-6635924bdd7b607a</mlrss:link>
-          <mlrss:summary>Prior Labsが表データ向け基盤モデルの新版「TabPFN-4」をリリースした。前版のTabPFN-3.5と比べて100倍高速とされ、推論時間は行数に対して2乗未満のオーダーでしか増えないと説明されている。一方、利用者による3つのデータセットでの比較検証では、LightGBMが精度で2勝1敗、速度でも上回ったとの報告があり、日常的な用途ではLightGBMで十分との見方も共有されている。検証は少数のデータセットに基づくもので一般化はできないが、表データ領域で基盤モデルと勾配ブースティングのどちらを選ぶかを考える際の参考情報になる。</mlrss:summary>
-          <mlrss:pub-date>2026-12-02T19:33:53+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:4d257eb74d80b25b06342050c9eacc48fa7f92e2778ff92bd5f2cdfb617236e6" source-type="gmail" category="Engineering" anchor="true">
-          <mlrss:title>DeepSeek、Huawei Ascend 950DT向け推論エンジンをオープンソース化</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-4d257eb74d80b25b</mlrss:link>
-          <mlrss:summary>DeepSeekが、Huawei Ascend 950DT向けの本番級の推論エンジンと演算子層をオープンソースとして公開した。公開資料では、長いタスク・キャッシュヒット率97%超・電力80%維持という条件下で、アクセラレータ1枚あたりの収益がNVIDIA GB300の約37%に相当するとされている。数値はDeepSeek側が示した特定条件での比較であり、第三者による検証結果ではない点に留意が必要だが、中国製シリコンが実運用でどの程度使えるかについての重要な情報更新だとして、一読を勧める声が出ている。米国の輸出規制下での国産チップ活用の進展を示す材料の一つといえる。</mlrss:summary>
-          <mlrss:pub-date>2026-12-02T19:33:53+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:581ec1eda9fc1718b562e55928bc0d0bef80d32e61f714d3d07262d86cdb6ec3" source-type="gmail" category="Research" anchor="true">
-          <mlrss:title>非同期RLVRでサンプラー側を学習対象にする新手法、LLM任せの評価への警鐘も</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-581ec1eda9fc1718</mlrss:link>
-          <mlrss:summary>検証可能な報酬による強化学習(RLVR)について、最終的に欲しいのは推論モデルなのだからサンプラー側こそ学習対象にすべきだとする論文が出た。トレーナー側に不完全なlogprobを写すのではなく、順伝播を変えてサンプラーの方策勾配を計算する手法で、Nathan Lambert氏は既存手法に代わる優れたアイデアと評価している。別の話題として、評価や分析をLLMに任せて生データを確認しないことは強いアンチパターンだとの指摘が共有された。LLMの判定と人手評価が大きく食い違う例は珍しくないという。少数の難しい事例を固定して繰り返し採点する評価手法の紹介もあった。</mlrss:summary>
-          <mlrss:pub-date>2026-12-02T19:33:53+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:80c55e48780a59f3ec516a5821dad9f1088956c4f51271956c3911a2178340d6" source-type="gmail" category="Engineering" anchor="true">
-          <mlrss:title>Algomatic、会議の文字起こし・話者分離モデルをローカル環境で比較</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-80c55e48780a59f3</mlrss:link>
-          <mlrss:summary>Algomaticが、AIエージェントに渡す会議コンテキストの質を高める仕組みを解説した技術ブログを公開した。話者分離と文字起こしをローカル環境で行う構成を採り、文字起こしモデル5種と話者分離モデル4種を比較検証している。会議の音声をクラウドに送らずに処理したい場合や、発言者ごとに整理された議事データをエージェントの入力として使いたい開発者にとって、モデル選定の参考になる内容とされる。具体的な優劣は用途や音声条件に左右されるため、自社の会議データで同様の比較を行う際の手順の例として読むのがよさそうだ。</mlrss:summary>
-          <mlrss:pub-date>2026-12-02T19:33:53+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:0d9685a9d330940a57b82a04a67bec6bb8e023cc3aecfc6e1080fb4e42789e29" source-type="gmail" category="Other" anchor="true">
-          <mlrss:title>Steam Next Fest中止やPerplexity Computerの新機能など、その他の動き</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-0d9685a9d330940a</mlrss:link>
-          <mlrss:summary>Valveが2027年2月のSteam Next Festを中止した。ゲームとデモの申請が急増して審査が滞ったためで、The VergeはAI生成ゲームの増加と関連付けて報じている。Perplexity Computerは、内部で作成したWebアプリをデスクトップアプリとして導入できる機能を追加した(現時点ではChromeとEdgeが対象)。Google Search Consoleには、検索のAI機能経由のクリック数を示すレポートが加わる。Oxford Dictionariesは、低品質なAI生成プロパガンダを指す「slopaganda」を今年の言葉に選んだ。脳細胞を使った計算機を研究者に貸し出す取り組みも報じられている。</mlrss:summary>
-          <mlrss:pub-date>2026-12-02T19:32:06+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:ed9e913d9fa15d29f4efc625756d2c16860ddaf5971d0f3c0b618cee748fa4e0" source-type="rss" category="Engineering" anchor="false">
-          <mlrss:title>AI導入は組織設計の問題である:強制ではなく段階的な定着を</mlrss:title>
-          <mlrss:link>https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem</mlrss:link>
-          <mlrss:summary>Kevin Mannix氏による論考。AI導入は組織設計の問題であり、トップダウンの義務化で押し付けるべきではないと論じる。利用量そのものを評価したMetaの施策が低品質な成果物とコードレビューの滞留を招いて撤回された例などを挙げ、失敗の根本原因は既存の組織構造とAIを前提とした働き方の不一致にあるとする。クラウド移行が数年かけてDevOpsやSREといった実践を生んだ前例にならい、少数のチームから始めて学びを記録し、段階的に広げることを提案。指標は利用量ではなく速度・品質・事業価値で測り、技術の進歩に合わせて組み替えられる組織にすべきだとしている。</mlrss:summary>
-          <mlrss:pub-date>2026-12-02T18:22:32+00:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:76a5ee4b695bd7a9d7d8fe0ca0e2378d88f30f6db4ad3ea7451c67076c3041f5" source-type="gmail" category="AI" anchor="true">
-          <mlrss:title>Amazon、1.1兆パラメータのオープンウェイトモデル「Ergo」を公開</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-76a5ee4b695bd7a9</mlrss:link>
-          <mlrss:summary>Amazonが自社開発のオープンウェイトモデル「Ergo」を公開し、Jeff Bezos氏が自ら発表した。総パラメータ1.1兆、トークンあたり550億がアクティブなMixture-of-Experts型の推論モデルで、ソフトウェア開発やAIエージェント用途に最適化され、ファインチューニングや商用利用が可能。自社ハードウェアでもBedrockでも動かせる。Artificial Analysisの指数では38を記録し、米国のオープンウェイトモデルで首位とされる。AWSは毎秒2,200トークンを出力するTurboモードも限定プレビューで提供。一方、日本語が弱く出力の揺れが大きいとの国内の検証報告もある。</mlrss:summary>
-          <mlrss:pub-date>2026-12-02T07:35:07+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:25a6fcba84203a15fb8b17a4ed45fe96504824831f9874374f58420ee522e65c" source-type="gmail" category="Engineering" anchor="true">
-          <mlrss:title>NVIDIAとCerebras、分離型推論で複数年の戦略提携</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-25a6fcba84203a15</mlrss:link>
-          <mlrss:summary>NVIDIAとCerebrasが、エージェント推論の高速化に向けた複数年の戦略的提携を発表した。NVIDIAのDynamoとGB300 NVL72がプレフィル(入力処理)を、CerebrasのCS-3が超高速なトークン生成(デコード)を担う「分離型推論」の構成をとる。Cerebrasは超高速推論の需要が供給を大きく上回っているとし、世界中のデータセンターで利用可能にすることを目指すと説明している。既存GB300の長寿命化につながるとの見方や、SRAM系デコーダーの台頭を予想する声のほか、AMDとの関係が背景にあるとの観測も出ているが、いずれも外部の見立てである。</mlrss:summary>
-          <mlrss:pub-date>2026-12-02T07:35:07+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:a1a94cd26e5dc008b5475176ef2a27b892134ab56e78faeed73433c79ad422e7" source-type="gmail" category="Engineering" anchor="true">
-          <mlrss:title>NVIDIAとSpaceX、軌道上データセンター向け基盤「Kyber Galaxy」を発表</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-a1a94cd26e5dc008</mlrss:link>
-          <mlrss:summary>NVIDIAが、SpaceXと共同設計した軌道上データセンター向け計算基盤「Kyber Galaxy」を正式に発表した。Vera Rubin NVL72を宇宙向けに再設計したもので、SpaceXのAI衛星網Starmindで使われる。SpaceXは年間190億ドル分のチップを宇宙へ打ち上げる計画と伝えられており、放熱や採算面の限界を検証する記事も出ている。地上側では、SpaceXがStarmindデータセンターについてテキサス州に大気関連の許可を申請したと報じられた。4.3ギガワット分の燃料電池で稼働させる計画で、汚染規制の解釈をめぐって異論があるという。</mlrss:summary>
-          <mlrss:pub-date>2026-12-02T07:35:07+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:6de5d7cef9064fd037a0eb8b72f62c9a29ceaa1f4df9f8f996b2ec9153ae8053" source-type="gmail" category="Product" anchor="true">
-          <mlrss:title>Meta、AI端末「Muse Charm」を299ドルで米国発売</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-6de5d7cef9064fd0</mlrss:link>
-          <mlrss:summary>MetaがConnect 2026で披露したAIデバイス「Muse Charm」を米国で299ドルで発売した。約2インチのOLED画面、両面カメラ、指紋センサーを備えるストップウォッチ大の端末で、Verizonの5G回線1年分が付属する。購入はAIアシスタントMuseに頼む形で行い、登録済みの決済カードで注文される。EUでは未発売。1週間試用したBloombergのMark Gurman氏は、料理の注文や散髪の予約、メール処理などをこなせたと報告し、1年ほどでスマートフォン上の作業の多くを代替し得るとの見方を示した。一方、既存アプリと機能が重なる端末を別に持ち歩く価値を疑問視する声もある。</mlrss:summary>
-          <mlrss:pub-date>2026-12-02T07:35:07+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:6015f2c1b9bce29665e1243d642fff7a648cf10696816bf2c10f48c1d332a615" source-type="gmail" category="Product" anchor="true">
-          <mlrss:title>Gemini API、2.5 Flashも非推奨に　Gemini 4の導入価格も終了</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-6015f2c1b9bce296</mlrss:link>
-          <mlrss:summary>Gemini APIで、2.5 Proに続いて2.5 Flashも正式に非推奨となり、12月1日から後継モデルへ自動リダイレクトされるようになった。同日にはGemini 4 CarbonとArgonの導入価格も終了している。GoogleのPatrick Loeber氏は、ArgonからCarbonまたはNeonへの移行を勧めている。移行先候補のNeonについては、OpenRouterでの公開以来、処理トークンの77%がソフトウェア開発用途で占められているとされ、従来のGeminiとは使われ方が大きく異なる点が指摘されている。旧モデルを指定したまま運用しているアプリケーションは、挙動や費用の変化を確認する必要がある。</mlrss:summary>
-          <mlrss:pub-date>2026-12-02T07:35:07+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:464b4a580e57ca88967ead8c013d70ee327173f46b46be018c6071a994a7096d" source-type="gmail" category="Funding" anchor="true">
-          <mlrss:title>OpenAI、評価額1.25兆ドルでの200億ドル調達が難航との報道</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-464b4a580e57ca88</mlrss:link>
-          <mlrss:summary>Financial Timesの報道として、OpenAIがIPO前の大型資金調達を完了できずにいると伝えられた。当初は評価額1.4兆ドル・調達目標300億ドルを掲げていたが、これを引き下げた後も目標に届いていないという。11月上旬に評価額1.25兆ドルで110億ドルの第1弾をまとめたものの、目標の200億ドルには達していない。OpenAIとAnthropicの双方に出資する投資家の間では、AnthropicのIPOで最も不利になるのはOpenAIだとの声があるとされ、資金燃焼の加速が上場を難しくし得るとの報道も出ている。いずれも報道ベースの情報で、同社の公式発表ではない。</mlrss:summary>
-          <mlrss:pub-date>2026-12-02T07:35:07+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:4ec86e3eddcc9071f0b3f9a0071be1f67b71861efa7c5bd219becc7ffbb04fff" source-type="gmail" category="Research" anchor="true">
-          <mlrss:title>White Circleの事後学習コンペ「HALO」、計算資源を500万ドル規模に拡大</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-4ec86e3eddcc9071</mlrss:link>
-          <mlrss:summary>White Circleが主催する事後学習(ポストトレーニング)のコンペティション「HALO」が規模を拡大した。参加者に提供する計算資源を当初の150万ドルから500万ドルへ、賞金を40万ドルへ引き上げている。OpenAIやGoogle DeepMindに加え、MetaやNVIDIAなど計14社が協賛し、約3,000人が22のトラックで競う。同社のオープンソースツールHaloを使うと、手元にGPUがなくてもHugging Face上のモデルを学習させられるという。開始後の登録も受け付けている。事後学習の手法を広い参加者層で競わせる場として注目されている。</mlrss:summary>
-          <mlrss:pub-date>2026-12-02T07:35:07+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:b2b3cd34b471690df0463e6e87de49f13655f59b4baa253d2c467176b550f0e1" source-type="gmail" category="Startup" anchor="true">
-          <mlrss:title>Tacit、無音の口の動きでAIに入力するヘッドホンを発表　9,350万ドル調達</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-b2b3cd34b471690d</mlrss:link>
-          <mlrss:summary>スタートアップのTacitがステルスを脱し、声を出さずに口を動かすだけでAIを操作できるヘッドホンを発表した。あわせて9,350万ドルの資金調達も明らかにしている。内蔵の無線センサーが唇・舌・顎の動きを読み取り、テキスト入力やAIへのプロンプト、合成音声に変換する仕組み。音声入力の速さと、キーボード入力のように周囲に内容を聞かれないプライバシーを両立する新しい入力手段と位置付けられている。AIとの対話のあり方を変え得るとの期待の声が出ているが、認識精度など実用面の評価は今後の検証を待つ段階である。</mlrss:summary>
-          <mlrss:pub-date>2026-12-02T07:35:07+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:8eb15b08ce0a08e08fc3a38c57cdbbb2ba453641b76e0fc87a235b72c181f152" source-type="gmail" category="Engineering" anchor="true">
-          <mlrss:title>AWS、SRAMのみで構成したデコード特化チップ「Trainium3 SR」を投入</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-8eb15b08ce0a08e0</mlrss:link>
-          <mlrss:summary>AWSが、SRAMだけで構成したデコード特化の推論アクセラレータ「Trainium3 SR」を発表した。チップあたり4GB、スレッドあたり32GBのSRAMを搭載し、既存のTrainium3ラックに組み込める設計で、すでにAWS社内で稼働しているという。トークン生成の段階を専用ハードウェアに切り出す流れは、同日に発表されたNVIDIAとCerebrasの分離型推論とも方向性が重なる。Jeff Bezos氏は、次世代のTrainium4がTrainium3比で10倍の計算性能になる見込みだとも述べた。オープンウェイトモデルErgoと組み合わせ、AIの運用コストを下げる狙いがあると報じられている。</mlrss:summary>
-          <mlrss:pub-date>2026-12-02T07:35:07+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:094dc698e1f0436237c3dd004f797d81607d858037201025f71e89a21c47b628" source-type="gmail" category="Security" anchor="true">
-          <mlrss:title>GPT-6.2 Astraが英AISIの最難関サイバー演習を突破、OpenAIはGPT-6.2 Cyberを発表</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-094dc698e1f04362</mlrss:link>
-          <mlrss:summary>英AI Security Institute(AISI)は、同機関で最難関のサイバーレンジ「Zero Energy」をGPT-6 AstraとGPT-6.2 Astraの2モデルが解いたと発表した。既存手法の当てはめではなく、仮説を立てて検証しツールを自作する研究的な取り組み方を示したとされ、AISIはこうした振る舞いを初めて観測したとしている。続いてOpenAIはサイバーセキュリティ特化の新モデルGPT-6.2 Cyberを発表。適格な顧客はOpenAI API、Codex、Amazon Bedrock経由で早期アクセスでき、重要インフラの防御用途向けに最大2,500万ドルのAWSクレジットを用意する。</mlrss:summary>
-          <mlrss:pub-date>2026-12-02T07:35:07+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:752d368c40b45924a319fc0075f18d84962826e0b576af5f0a6cd85751ff3a8f" source-type="gmail" category="Research" anchor="true">
-          <mlrss:title>Hugging Face「State of Open Source AI」公開、公開モデルは300万超</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-752d368c40b45924</mlrss:link>
-          <mlrss:summary>Hugging Faceが半年ごとのレポート「State of Open Source AI」の最新版を公開した。Hub上の公開モデルは300万を超えた。ロボティクス分野のデータ共有が大きく伸びており、2026年のデータセットカテゴリではテキスト生成に次ぐ2番目の人気になったと報告されている。モデル面では、AlibabaがQwen3.8-27Bについて、公開1か月で13,000を超える「いいね」を集めHub史上の新記録になったと述べている。オープンモデルの裾野の拡大と、言語以外の領域への広がりを示す内容となっている。</mlrss:summary>
-          <mlrss:pub-date>2026-12-02T07:35:07+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:8fd9788520aa017e7d901387cd1707558b3e712476ccd1f8d5cab20fbc011d7a" source-type="gmail" category="AI" anchor="true">
-          <mlrss:title>SpaceXSIとTesla SI、リアルタイム画面操作モデル「Groktimus」を公開</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-8fd9788520aa017e</mlrss:link>
-          <mlrss:summary>SpaceXSIとTesla SIが、共同開発したリアルタイムのコンピュータ操作モデル「Groktimus」を公開した。画面のリアルタイム映像のピクセルを入力として受け取り、マウスとキーボードの操作をエンドツーエンドで直接出力する方式をとる。ライブ配信ではDiablo IVの新シーズンをプレイする様子が披露され、低遅延が求められるゲームで動作する点が驚きをもって受け止められている。スクリーンショットを段階的に解釈する従来型のコンピュータ操作エージェントとは異なる設計であり、業務アプリケーションでの精度や安全性については今後の検証が必要になる。</mlrss:summary>
-          <mlrss:pub-date>2026-12-02T07:35:07+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:a3aa8d406464a059857b7a7f7c7b1e8e5de72f0203cc2fa99bba1eb4a62b48f1" source-type="gmail" category="Research" anchor="true">
-          <mlrss:title>Google、細胞の薬剤反応を予測するオープンモデル「CellGemma」を公開</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-a3aa8d406464a059</mlrss:link>
-          <mlrss:summary>Google DeepMindが、ヒト細胞が薬剤にどう反応するかを予測する生物学特化モデル「CellGemma」を公開した。Gemma 4 E4Bベースで、ワークステーションのGPU1基で動く。細胞を「発現している遺伝子の順序付きリスト」という文として表現し、約2万の遺伝子それぞれに専用トークンを割り当てる。Googleは、同社の研究で32の評価すべてにおいて平均応答ベースラインを上回った唯一のモデルだとするが、具体的な数値は示されていない。ペンシルベニア大学との共同研究では、耐性を持つ甲状腺がん細胞株をCAR-T療法に反応しやすくする薬剤候補を示した。ただし査読前で、培養細胞での結果にとどまる。</mlrss:summary>
-          <mlrss:pub-date>2026-12-02T07:35:07+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:4d80cf07407ae2ce824e0dbfc4d60456181c6567fea8f4915093293c97e5ab21" source-type="gmail" category="Product" anchor="true">
-          <mlrss:title>AWS、Claudeを顧客データセンター内で提供へ　エージェント統制機能も発表</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-4d80cf07407ae2ce</mlrss:link>
-          <mlrss:summary>AWSが、AnthropicのClaudeを顧客自身のデータセンター内で動かせるようにすると発表した。フルマネージドの「AI Factories」の選択肢として提供され、AWSが現地でインフラの設置・運用・保守を担う。オンプレミス提供はオープンウェイトモデルの持続的な強みではなくなるとの指摘があり、参入時期が予想より早いとの声も出ている。あわせてAWSは、企業の業務の仕組みをエージェント向けに地図化する「AWS Context」と、エージェントが実行しようとする操作を社内ルールに照らして検査し違反を遮断する「Greenlight」(プレビュー)も発表した。</mlrss:summary>
-          <mlrss:pub-date>2026-12-02T07:35:07+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:8607485e465ba73721d2ca9124a96f3cd3e21a1a5c81ea2944c8de498b8a39d2" source-type="gmail" category="Tools" anchor="true">
-          <mlrss:title>Kaggle、1プロンプトで3D FPSを作らせて比べる「FPS Arena」を公開</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-8607485e465ba737</mlrss:link>
-          <mlrss:summary>Kaggleが、単一のプロンプトからモデルにゲームを作らせて比較する企画の新版「FPS Arena」を公開した。3Dレースゲームに続くもので、今回は3DのFPSゲームを1プロンプトで生成させる。ユーザーが2つのゲームを実際に遊び比べ、どちらが優れているかを投票する形式で順位が決まる。現時点のリーダーボードは1位がGPT-6.2 Astra、2位がClaude Opus 5.5、3位がGemini 4 Carbon。自動採点では測りにくい「遊べるかどうか」を人間の比較投票で評価する点が特徴で、コード生成能力の体感的な差を見る材料の一つになる。</mlrss:summary>
-          <mlrss:pub-date>2026-12-02T07:35:07+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:158104f4df50a101e6cab7f06e4115e948679249033836d536ab0da6d1ef0e97" source-type="gmail" category="Other" anchor="true">
-          <mlrss:title>SmarterX週次まとめ:Tidalの完全AI生成楽曲禁止、SpaceXとTeslaの統合交渉報道など</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-158104f4df50a101</mlrss:link>
-          <mlrss:summary>SmarterXの週次ニュースレターから、既報以外の主な話題。音楽配信のTidalは12月9日から完全にAIで生成された楽曲を禁止するが、AI支援ツールを使った制作は引き続き認める。Financial Timesによると、SpaceXとTeslaは3.5兆ドル規模となり得る統合の交渉に独立取締役5人を充てた。Wall Street JournalなどDow Jonesの消費者向けニュースサイトは、ボットを既定で拒否する設定になった。DeepMindのShane Legg氏は「最小限のAGI」に2028年より前に到達する確率を50%超と見積もる。OpenAIは米国20地域の小規模事業者にAI支援を無償提供する試験事業を始めた。</mlrss:summary>
-          <mlrss:pub-date>2026-12-02T02:37:32+09:00</mlrss:pub-date>
-        </mlrss:story>
-        <mlrss:story uid-hash="sha256:ad8e2e1f4c276e2829d6a9d211e8e21aedfd47dbca0fd8d02ba5a6cea7b97381" source-type="gmail" category="Security" anchor="true">
-          <mlrss:title>The AI Report見出し:Hugging Face上のモデルにマルウェア混入との報告など</mlrss:title>
-          <mlrss:link>https://coding-ixu.github.io/ml-rss-feed/#item-ad8e2e1f4c276e28</mlrss:link>
-          <mlrss:summary>ニュースレターThe AI Reportは、Hugging Face上で公開されているモデルにマルウェアが潜んでいたとする話題を主要項目の一つとして取り上げた。このほか、GoogleがWorkspaceのエージェント機能を自社のMCPサーバー経由に限定すること、Nvidiaが東南アジア向けの出荷を停止したことも見出しとして挙げられている。本ダイジェストでは見出しと概要のみを確認しており、被害の範囲や手口、各社の公式発表の内容といった詳細は確認できていない。公開モデルを取得して実行する場合は、配布元と形式を確認するといった基本的な対策があらためて重要になる。</mlrss:summary>
-          <mlrss:pub-date>2026-12-02T02:04:52+09:00</mlrss:pub-date>
         </mlrss:story>
       </mlrss:stories>
     </item>
