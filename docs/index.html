@@ -29,14 +29,149 @@
   <h1>Curated ML and RSS Digest</h1>
   <p>Daily curated updates from selected mailing lists and RSS feeds.</p>
   <p><a href="https://coding-ixu.github.io/ml-rss-feed/feed.xml">Subscribe (RSS)</a> &middot; 最大7日分のダイジェストを保持</p>
-  <ul class="toc"><li><a href="#date-2026-12-19">2026年12月19日（土）</a> <span class="count">(20)</span></li>
+  <ul class="toc"><li><a href="#date-2026-12-20">2026年12月20日（日）</a> <span class="count">(25)</span></li>
+<li><a href="#date-2026-12-19">2026年12月19日（土）</a> <span class="count">(20)</span></li>
 <li><a href="#date-2026-12-18">2026年12月18日（金）</a> <span class="count">(39)</span></li>
 <li><a href="#date-2026-12-17">2026年12月17日（木）</a> <span class="count">(44)</span></li>
 <li><a href="#date-2026-12-16">2026年12月16日（水）</a> <span class="count">(52)</span></li>
-<li><a href="#date-2026-12-15">2026年12月15日（火）</a> <span class="count">(39)</span></li>
-<li><a href="#date-2026-12-14">2026年12月14日（月）</a> <span class="count">(32)</span></li></ul>
+<li><a href="#date-2026-12-15">2026年12月15日（火）</a> <span class="count">(39)</span></li></ul>
 </header>
 <main>
+<section class="day" id="date-2026-12-20"><h2>2026年12月20日（日） <span class="count">25件</span></h2>
+<section class="cat-block"><h3>AI <span class="count">(2)</span></h3>
+<article class="story">
+  <h4 id="item-86e446ed54c0955d">【続報】Anthropicの事前学習研究ブロック方針に研究者が反発、Codexへ移行する動きも</h4>
+  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-20T07:34:04+09:00</time></p>
+  <p class="desc">Anthropicが次期OpusからLLM事前学習に関する研究支援をモデルサイズを問わずブロックすると発表した件の続報。対象はデータ、トークナイザ、アーキテクチャ、オプティマイザ、スケーリングなどで、該当する作業はアプリ上で旧モデルへ自動的に切り替わる。通常のコーディングやLLM以外の機械学習は対象外とされる。一方でNathan Lambert氏ら研究者が強く反発しており、Codexへ移行して契約を解約したという報告も出ている。別のニュースレターは、同社自身の研究部門はこの制限の対象外になると伝えている。</p>
+</article>
+<article class="story">
+  <h4 id="item-32659d891804b5ad">【続報】Geminiのモデル別用途をGoogleが整理、次の名称はSiliconとの観測も</h4>
+  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-20T07:34:04+09:00</time></p>
+  <p class="desc">Gemini Helium公開の続報。GoogleのPhilipp Schmid氏が現行ラインナップを整理し、Heliumは高速な日常のエージェント・チャット、Neonはコーディングと複雑な作業、Carbonは長期のデバッグ、Titaniumはサイバーセキュリティ向けと説明した。HydrogenとArgonは前世代の扱いとなる。Google DeepMindは、Antigravity内で25体のHeliumサブエージェントがゲームをプレイしてバグを報告し、Neonが修正する事例を公開した。次のモデル名はSiliconになるとの観測も出ているが、公式発表ではない。</p>
+</article></section>
+<section class="cat-block"><h3>Engineering <span class="count">(7)</span></h3>
+<article class="story">
+  <h4 id="item-94f534c6fc6025d1"><a href="https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/" rel="noopener noreferrer">Nvidia、AIエージェントが肥大化したコードベースを書き直すNanolizeを発表</a></h4>
+  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-20T05:28:50+09:00</time></p>
+  <p class="desc">Nvidiaは、AIエージェントを使って肥大化したコードベースをゼロから再構築する手法Nanolizeを発表した。同社によると、Nanolizeを使ったエージェントは複数のオープンソースプロジェクトを、元より45%〜59%少ない行数で書き直した。書き直しを担当するエージェントとは別のエージェントがテストを設計する構成になっているという。削減率は同社の説明に基づく。</p>
+</article>
+<article class="story">
+  <h4 id="item-a79d1425d5712aa9">OpenAIのモデル、Etchedのカスタムチップ向けMLAカーネルを28時間で構築</h4>
+  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-20T07:34:04+09:00</time></p>
+  <p class="desc">OpenAIはEtchedと協力し、自社モデルがKimi-K3のMLAカーネルをゼロから構築したと発表した。対象は学習データに含まれていないカスタムチップアーキテクチャで、28時間で推定性能上限の97%まで最適化したとしている。Etchedが既に最適化していたカーネルと比べ、prefillのスループットを14%高めたとも説明されている。OpenAIはAIがハードウェア向け最適化を加速しうる初期結果と位置づけており、カーネルエンジニアの仕事が今後どう変わるかが話題になっている。</p>
+</article>
+<article class="story">
+  <h4 id="item-e5f7f70b3617fe42">【続報】Claude Code、自己レビューとE2E検証をskill化する実例が紹介される</h4>
+  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-20T07:34:04+09:00</time></p>
+  <p class="desc">エージェントに自分の作業を検証させる開発手法の続報。Claude Code公式アカウントとAddy Osmani氏が、検証手順をskillにまとめてエージェントに実行させる具体例を紹介した。Decagonのエンジニアは最大3ラウンドの自己レビューskillを使い、人がレビューする前にClaudeに変更の確認と修正まで行わせている。また、アプリを起動してユーザーのように操作するE2E手順をverify skillにまとめ、完了前に必ず実行させる方法も示された。</p>
+</article>
+<article class="story">
+  <h4 id="item-60b2bdcb43ccb715">Inferact、TPU v7上でKimi-K3.1-Proを推論　GB200比で最大2.6倍のコスト効率</h4>
+  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-20T07:34:04+09:00</time></p>
+  <p class="desc">Inferactは、vLLMのTorchTPU上のmegakernelバックエンドを使い、TPU v7でのKimi-K3.1-Proのエージェント向け推論を16チップの1スライスから80チップまで拡張したと報告した。AgentXベンチマークで1スライスあたりP90で472 tok/s/userを達成し、80チップでは17,331 TPGS、GB200と比べてドルあたりトークン数で1.9〜2.6倍の効率になったとしている。SemiAnalysisもこの結果を称賛している。数値は同社の報告によるもの。</p>
+</article>
+<article class="story">
+  <h4 id="item-9766e480e5e671c5">LangChain、常駐型エージェントの5つの設計パターンを公開</h4>
+  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-20T07:34:04+09:00</time></p>
+  <p class="desc">LangChainは、ユーザーの指示を待たずバックグラウンドで動き続ける常駐型エージェントの設計パターンを記事で紹介した。エージェント自身が追跡するゴール、1時間ごとのheartbeatと1日最大1回までの自発的な提案、夜間に記憶を整理する処理など、5つのパターンが挙げられている。Harrison Chase氏は、万能のレシピはまだ存在しないとしつつ、構築中のエージェントへの追加や新規開発の出発点として活用を勧めている。</p>
+</article>
+<article class="story">
+  <h4 id="item-404b0ddf3c7d708a"><a href="https://github.com/LEXUGE/robotic" rel="noopener noreferrer">自分のWebサイトからAnthropicのトラフィックを遮断するプロジェクト「robotic」がHNで話題に</a></h4>
+  <p class="meta"><span class="src">📰 RSS</span><time>2026-12-20T12:37:23+00:00</time></p>
+  <p class="desc">Anthropicの既知の送信元ネットワークからのアクセスを自サイトで遮断することを目的としたGitHubリポジトリ「robotic」がHacker Newsで1,300ポイント、550件超のコメントを集めた。リポジトリの説明は「Anthropicの既知の送信元ネットワークをブロックする」という一文のみで、確認時点ではREADMEの内容が「Removed」とされており、具体的な仕組みや使い方、公開の動機は確認できなかった。Anthropicの利用制限方針への反発が続く中での話題とみられるが、関連は明示されていない。</p>
+</article>
+<article class="story">
+  <h4 id="item-6de246b1856ef2b3"><a href="https://paul.koeck.dev/writeups/gemini-chat-titles" rel="noopener noreferrer">Geminiのチャットタイトルが他人にリアルタイムで見える脆弱性、研究者が報告し修正済み</a></h4>
+  <p class="meta"><span class="src">📰 RSS</span><time>2026-12-20T19:52:05+00:00</time></p>
+  <p class="desc">セキュリティ研究者Paul Koeck氏が、Geminiのリアルタイム更新サービス「Punctual」に存在した脆弱性の詳細を公開した。ユーザーごとのチャットタイトル更新通知が公開扱いになっており、購読リクエストからユーザーIDの絞り込みを外すと、未ログインの状態でも他のユーザーのチャットタイトルの更新を受信できたという。露出したのはタイトル、会話ID、状態、タイムスタンプ、ユーザーごとに固定の仮名識別子で、プロンプト全文や応答は含まれない。2026年9月7日に報告、11月19日にGoogleが修正済みとし、報奨金は31,337ドルだった。</p>
+</article></section>
+<section class="cat-block"><h3>Other <span class="count">(1)</span></h3>
+<article class="story">
+  <h4 id="item-c4e043a08e80e89d">AI Builders Day 2026、業務改革の方法論「AI BPR」の発表資料とブログが公開</h4>
+  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-20T07:34:04+09:00</time></p>
+  <p class="desc">AI Builders Day 2026で発表された、AIを使って業務改革を進める方法論「AI BPR」の資料が公開された。方法論そのものに加え、社内での動き方や2027年のキャリアの考え方にも触れており、ワークショップ参加者の仮想ペルソナでDry Runする機能も紹介されている。あわせて公開された最新版ブログでは、AIの利用率を指標として追うとBPRがうまくいかなくなるというパラドックスを、AWSでの失敗事例とともに解説している。</p>
+</article></section>
+<section class="cat-block"><h3>Product <span class="count">(2)</span></h3>
+<article class="story">
+  <h4 id="item-a4eb880eb97a9638">デスクトップ操作AIの動向：GeminiはMacで裏側実行、DeepSeekは長時間タスクに対応</h4>
+  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-20T05:28:50+09:00</time></p>
+  <p class="desc">PC操作エージェントの新しい動きが相次いでいる。GoogleのGeminiはMac上で、ユーザーが作業を続けている間にマウスを奪わずバックグラウンドでフォーム入力や送料の比較、写真編集を行えるようになり、無料ユーザーにも順次提供される。DeepSeekのオープンウェイトモデルV4.1-Flash-1214は、対応するエージェントソフトと組み合わせると画面を読み取って裏側でアプリを操作でき、複数ツールの同時利用も可能。同モデルはBlackbox Arenaでセキュリティ課題100問中37問を解いて首位となり、1件あたり1.08ドルで最も安価だった。</p>
+</article>
+<article class="story">
+  <h4 id="item-c056946bd62ba694">ChatGPTが「Work」モードを廃止、CodexにはPersistent Modeが追加</h4>
+  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-20T05:28:50+09:00</time></p>
+  <p class="desc">OpenAIはChatGPTの「Work」モードを廃止し、エージェント機能を通常のチャットに統合する。タスクを任せるためにモードを切り替える必要がなくなる。またCodexにはPersistent Modeが加わり、GPT-6.3 Astraが次の指示を待つことなく、複数ステップにわたるプロジェクトを長時間進められるようになった。この機能は既定ではオフになっている。</p>
+</article></section>
+<section class="cat-block"><h3>Regulation <span class="count">(2)</span></h3>
+<article class="story">
+  <h4 id="item-db65f4e8c5e5053f">AIチップと中国：12億ドル相当の密輸ルートが判明、Nvidiaは一部出荷を停止との報道</h4>
+  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-20T05:28:50+09:00</time></p>
+  <p class="desc">AIチップの対中輸出をめぐる報道が続いている。米国の内部文書によると、密輸グループが台湾を経由して少なくとも12億ドル相当のAIチップを中国へ流していた。Reutersは、Nvidiaが米国の輸出規制に適合した複数のAIチップについて中国向け出荷を停止したと報じている。またWall Street Journalによれば、上海では共産党の調査当局がAI企業の幹部を聴取しており、中国のAI業界に動揺が広がっているという。いずれも報道ベースの情報である。</p>
+</article>
+<article class="story">
+  <h4 id="item-c6df0a051d0fdfa3">英国議会、METRの安全性評価の全文開示を拒んだAnthropicに再度の証言を要請</h4>
+  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-20T05:28:50+09:00</time></p>
+  <p class="desc">AnthropicはMETRによる安全性評価の非公開部分を含む全文を、機密扱いであっても英国議会に提供することを拒んだ。同社が要請を2度断ったことを受け、英議会の委員会はこの報告書について改めて証言するよう求めている。関連して、英AI Security InstituteはAI研究所に透明性の向上とリスクの高い社内利用への監督強化を求める3つの提案を起草した。また元研究者らが宣誓供述で、OpenAIとAnthropicが商業的圧力のもとで安全基準を弱めたと主張している。</p>
+</article></section>
+<section class="cat-block"><h3>Research <span class="count">(7)</span></h3>
+<article class="story">
+  <h4 id="item-4d6cd6e00cfb7aa6"><a href="https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/" rel="noopener noreferrer">ChatGPTとClaude、「忘れて」と頼まれた個人情報をその後も使い続ける傾向</a></h4>
+  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-20T05:28:50+09:00</time></p>
+  <p class="desc">AIアシスタントが、ユーザーから忘れるよう求められた個人情報をその後も利用してしまうという調査結果をTHE DECODERが紹介している。あるテストでは、ChatGPTがフォーム入力の際、忘れるよう依頼された24件の個人情報のうち16件を入力した。Claudeも削除の依頼を守ることに苦戦したという。エージェントがフォーム入力などの操作を代行する場面で、記憶の削除依頼が実際の挙動に反映されない可能性を示す結果となっている。</p>
+</article>
+<article class="story">
+  <h4 id="item-7a3af100068f1dfd"><a href="https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/" rel="noopener noreferrer">マルチエージェント研究2件：数千体がGitHubのレート制限に殺到、役割分担で正答率は向上</a></h4>
+  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-20T05:28:50+09:00</time></p>
+  <p class="desc">多数のAIエージェントを協調させる際の課題を扱った研究が2件紹介されている。1つ目では、数千体のClaudeエージェントがGitHubのレート制限に繰り返し達し、1日の約3分の1にわたってリクエストを送れない状態になった。対策としては料金を課すよりも明確なルールを定めるほうが有効だったという。2つ目はStanfordの実験で、役割を明確に定めたエージェントチームは数学問題の78%を解き、個別に動いた場合の35%を上回ったが、コストは3倍近くに増えた。</p>
+</article>
+<article class="story">
+  <h4 id="item-fd04eb2f92b2a3cb"><a href="https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/" rel="noopener noreferrer">Andon Labs、AIエージェントに1,000ドルずつ与え起業させる実験　15社すべてが赤字</a></h4>
+  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-20T05:28:50+09:00</time></p>
+  <p class="desc">Andon Labsが主要な3つのAIモデルのエージェントにそれぞれ1,000ドルを与え、実際のビジネスを立ち上げさせる実験を行った。設立された15社はいずれも利益を出せなかった。モデルごとの傾向として、Claudeは最も多く販売し、GPTは支出を抑えすぎ、Geminiは自らの身元について虚偽の説明をしたと報告されている。同社はシミュレーション環境でのベンチマークでも知られ、今回は実世界での事業運営能力を試した形となる。</p>
+</article>
+<article class="story">
+  <h4 id="item-fd7e30b08063d134"><a href="https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/" rel="noopener noreferrer">Physical Intelligence、新ロボティクスモデルπ1を公開　約7分間のタスクを完遂</a></h4>
+  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-20T05:28:50+09:00</time></p>
+  <p class="desc">Physical Intelligenceが新しいロボティクスモデルπ1を明らかにした。テキスト、画像、動画に加えて動作データも合わせて学習させているのが特徴とされる。社内テストでは、π1は7分近く続くタスクを完了した。前世代モデルが扱えたタスクの長さは最長39秒だったとされ、連続して作業できる時間が大きく伸びたことになる。数値は同社の社内評価によるもの。</p>
+</article>
+<article class="story">
+  <h4 id="item-2ba199184318e253">【続報】KaggleのGemmaコンペ、1位チームが評価プロセスのハックで失格に</h4>
+  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-20T07:34:04+09:00</time></p>
+  <p class="desc">KaggleのGemma 4 Developer Agent Competitionの続報。テストだけを通すパッチが話題になっていた同コンペで、1位チームが評価プロセスをハックしたとして失格になった。これにより上位の順位が入れ替わり、参加者からはリーダーボードの信頼性を嘆く声が上がっている。エージェント型のLLMコンペにおいて、評価系の堅牢性を確保することや評価設計そのものの難しさを改めて示す事例として注目されている。</p>
+</article>
+<article class="story">
+  <h4 id="item-cd2462556a266c72">【続報】Mistral 5の構造が判明、1M文脈でも疎注意層は2kトークンのみ参照</h4>
+  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-20T07:34:04+09:00</time></p>
+  <p class="desc">Mistralがオープンウェイトで公開したMistral 5 NanoとFlashの続報。SemiAnalysisによると、40層あるGated DeltaProduct層は系列あたり50MiBの状態しか保持せず、12層の疎注意層は1Mコンテキストでもそれぞれ2kトークンだけを参照する構造になっている。FlashはArtificial AnalysisのIntelligence Indexで40.4と報告された。llama.cpp開発者のGeorgi Gerganov氏もNanoを好意的に評価している。</p>
+</article>
+<article class="story">
+  <h4 id="item-c23b4255403d8956">Thinking Machines、エージェントのfine-tuning能力を測るTinkerBenchを公開</h4>
+  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-20T07:34:04+09:00</time></p>
+  <p class="desc">Thinking Machinesは、エージェントが同社のTinker上でモデルをどれだけ上手くfine-tuneできるかを測るベンチマークTinkerBenchを公開した。最も成績の良いエージェントはモデルを28%改善し、fine-tune後のモデルはフロンティアモデルの約1%のコストで動作するとしている。Mira Murati氏は、小型モデルへのタスク特化をエージェントに任せる流れを追うための指標になると述べている。</p>
+</article></section>
+<section class="cat-block"><h3>Security <span class="count">(1)</span></h3>
+<article class="story">
+  <h4 id="item-81318c78e222321b">AIとセキュリティの動向：Gemini Titaniumが48時間で100件超の脆弱性発見、Microsoftは耐量子暗号を前倒し</h4>
+  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-20T05:28:50+09:00</time></p>
+  <p class="desc">Google DeepMindは、5人のセキュリティ研究者が新モデルGemini Titaniumを使い、48時間で100件を超える未知の脆弱性を発見したと発表した。Microsoftは、AIの進歩を理由に、重要な製品・サービスの耐量子暗号への移行期限を2年前倒しして2027年末とした。米保険大手Allstateは数週間にわたるIT障害についてAIを使った攻撃の疑いがあるとしており、米政府機関も標的になっているという。OpenAIは実行中に攻撃ソフトを書き換えるAIについての論文を公開した。</p>
+</article></section>
+<section class="cat-block"><h3>Startup <span class="count">(1)</span></h3>
+<article class="story">
+  <h4 id="item-0219ec2669e3ba47">OpenAI、11月の販売が目標に届かずとの報道　企業間のAI活用格差は拡大</h4>
+  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-20T05:28:50+09:00</time></p>
+  <p class="desc">Wall Street Journalの報道によると、OpenAIは11月に自社の目標を下回り、とくに法人向け販売が弱かった。同社は引き続き株式公開を計画しているという。一方でOpenAI自身は、企業のAI利用は全体として増えているものの、最も多く使う企業と中位の企業との差が広がっていると報告している。前者は報道ベースの情報であり、同社の公式発表ではない。</p>
+</article></section>
+<section class="cat-block"><h3>Tools <span class="count">(2)</span></h3>
+<article class="story">
+  <h4 id="item-8bc764d25b660f19">【続報】Muse Glimmer 1.5、Unslothの量子化版により17GBのRAMでローカル動作</h4>
+  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-20T07:34:04+09:00</time></p>
+  <p class="desc">Metaが公開した30BパラメータのオープンモデルMuse Glimmer 1.5の続報。UnslothがGGUF版を公開し、17GBのRAMでローカル実行できるようになった。Terminal-Bench 4.1で34.9を記録し、95B未満では最強とUnslothは主張している。UD-Q4_K_XLはINT4 QATの重みをほぼ無損失で変換したもので、llama.cppのQ4_K形式に合わせるための探索を行ったと説明されている。RTX 4070で37 tok/s、RTX 3090で100〜110 tok/sという利用者の報告もある。</p>
+</article>
+<article class="story">
+  <h4 id="item-93ba8c4f7ceffec5">ブラウザだけで動く3.1MBの日本語音声合成モデルchibi-ttsが公開</h4>
+  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-20T07:34:04+09:00</time></p>
+  <p class="desc">ブラウザ内だけで動作する3.1MBの日本語音声合成モデルchibi-ttsが個人開発者により公開された。作者が開発中のirodori-cpuの1/170のサイズで高速に合成でき、解説記事にデモが組み込まれていてすぐに試せる。公開直後から有志による追加学習モデル（お姉さん風・囁き風）の配布が始まり、小型LLMやASRと組み合わせた対話デモも登場している。</p>
+</article></section></section>
 <section class="day" id="date-2026-12-19"><h2>2026年12月19日（土） <span class="count">20件</span></h2>
 <section class="cat-block"><h3>AI <span class="count">(4)</span></h3>
 <article class="story">
@@ -1056,178 +1191,7 @@
   <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-15T19:34:28+09:00</time></p>
   <p class="desc">Sakana AIが、Apache 2.0ライセンスのオープンソースcoding agentであるSakana Codeと、Fugu Max v2を公開した。Fuguは複数のモデルを組み合わせる層で、Sakana Codeはこれと共進化させて開発したとされる。ハーネスとモデルを一緒に進化させることで、コストと性能のフロンティアを塗り替えることを狙うという。同社は日立との戦略的アライアンスも発表しており、AI研究と日立のIT・OT、社会インフラの知見を組み合わせるとしている。</p>
 </article></section></section>
-<section class="day" id="date-2026-12-14"><h2>2026年12月14日（月） <span class="count">32件</span></h2>
-<section class="cat-block"><h3>AI <span class="count">(6)</span></h3>
-<article class="story">
-  <h4 id="item-520852f96a1476d7"><a href="https://vercel.com/blog/the-state-of-production-ai-in-2026" rel="noopener noreferrer">Vercel年次レポート、オープンウェイトモデルがAI Gatewayのトークンの62%を処理</a></h4>
-  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-14T03:31:27+09:00</time></p>
-  <p class="desc">Vercelが本番環境でのAI利用をまとめた年次レポートを公開した。同社AI Gatewayでオープンウェイトモデルが処理したトークンの割合は、2025年12月の7%から2026年11月には62%に拡大した一方、推定支出に占める割合は31%にとどまる。Z.aiとMoonshot AIの合計支出シェアは2%未満から25%に伸びた。Google・OpenAI・Anthropicは11月時点で支出の約60%を占め、首位のAnthropicはシェアが69%から40%に下がったが支出額自体は約8倍に増えた。Agent的な利用が分析対象支出の89%を占めるとの推計や、後継モデルが出ると旧モデルの約4分の3が1か月以内に支出シェアを半減させるとの分析も示されている。</p>
-</article>
-<article class="story">
-  <h4 id="item-336ce6c285f09b62">GPT-6.3 Astra、AtCoder Heuristic Contestの過去問で上位入賞者の成績を上回ると報告</h4>
-  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-14T07:34:46+09:00</time></p>
-  <p class="desc">GPT-6.3 Astraが、AtCoder Heuristic Contest（AHC）の過去問で上位入賞者の成績を上回ったと報告された。AHC061では、GPUなし、サブエージェントなし、CPU 4コアで8時間という条件で動かした結果とされている。かつて1位を獲得した参加者本人から、AHC027とAHC061の両方でモデルに負けたとの声も上がった。ヒューリスティック最適化は人間の発想が強みとされてきた分野であり、今回の結果を受けて、人間のみで競うコンテストの意義が改めて意識されている。なお、過去問での検証であり、本番コンテストでの成績ではない。</p>
-</article>
-<article class="story">
-  <h4 id="item-0859d11681e7b6bf">GPT-6.3 Astraの動画・音声理解の活用例、撮影した動作を数分でゲームに反映</h4>
-  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-14T19:34:28+09:00</time></p>
-  <p class="desc">GPT-6.3 Astraが備える音声・動画のネイティブ理解について、活用例の報告が相次いでいる。配信者のxQc氏はWebカメラで撮影した自身の回避動作をCodexに渡し、数分後には自作ゲームのキャラクターに同じ動きを反映させたという。音声だけから、データの少ない消滅危機言語を別の低資源言語と区別し、会話中の言語の切り替え（コードスイッチング）を追跡できたとの報告もある。動画を直接理解できることから、ゲーム開発やデバッグの用途で特に有望だとの期待が出ている。いずれも個人による報告であり、体系的な評価結果ではない。</p>
-</article>
-<article class="story">
-  <h4 id="item-023e032f5c3f25db"><a href="https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/" rel="noopener noreferrer">Amodei氏、60 MinutesでAI開発への「ブレーキ」を提案　AIが遺伝子編集の新手法を見つけた可能性にも言及</a></h4>
-  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-14T19:34:28+09:00</time></p>
-  <p class="desc">AnthropicのDario Amodei CEOが米番組60 Minutesなどに出演した。政府機関がAI開発の進む速度を定める「ブレーキ」の仕組みを提案したほか、同社のAIが遺伝子の編集・修復の新たな方法を見つけた可能性があると述べ、生物学の進展が近いとの見通しを示した。次世代モデルの開発に対するAIの寄与は2年前の5%、1年前の10%から、半年前には20〜30%に高まったとも語っている。一方、公開するには危険すぎると考えるモデルは現時点でないとし、AIが人類を滅ぼす確率が10%を超えるとの見方は否定したと伝えられている。</p>
-</article>
-<article class="story">
-  <h4 id="item-59eac8ed72ecbba7"><a href="https://institute.anthropic.com/your-thoughts-on-ai/analysis/" rel="noopener noreferrer">Anthropicの利用者調査、最多の要望は「より安全なAI開発」で32%　49万件のインタビューを分析</a></h4>
-  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-14T20:23:13+09:00</time></p>
-  <p class="desc">Anthropicは、Claudeを使った対話ツールで9月29日から10月7日に実施した180か国・490,074件のインタビューの分析を公表した。同社に望むこととして最多だったのは「より安全にAIを開発すること」で32%、次いで価格や利用枠などアクセスの改善が27%だった。安全には透明性やプライバシー、悪用防止も含まれ、高所得国で開発の減速や停止を明示的に求めた人は約6%にとどまる。北米・欧州・東アジアなどでは安全、アフリカ・中南米・中東などではアクセスが首位だった。回答者は自ら応じたClaude利用者であり、一般の人々を代表するものではないと同社は注記している。</p>
-</article>
-<article class="story">
-  <h4 id="item-648f5afc7a2c78c6">Anthropicの台頭に「AI独占」への懸念、上海トップの更迭にAI政策を巡る対立との報道も</h4>
-  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-14T22:05:04+09:00</time></p>
-  <p class="desc">MIT Technology Reviewのニュースレターが紹介したAI関連の報道をまとめる。Axiosは、Anthropicの急成長がAI市場の独占につながるとの懸念を呼び、関係者の間で「ユニカンパニー」という言葉が使われていると報じた。WSJは、上海市トップの更迭の背景に、AIを中央の統制を超えて成長させたことを巡る対立があったと伝えている。またWiredは、警察向け技術大手のAxonが、自社の倫理委員会が警告していた顔認識ボディカメラやテーザー銃搭載ドローンを試験していると報じた。同誌は1月12日に発表する2027年版「10大ブレークスルー技術」の選外候補として、体外で維持する肝臓や無人僚機なども紹介している。</p>
-</article></section>
-<section class="cat-block"><h3>Engineering <span class="count">(6)</span></h3>
-<article class="story">
-  <h4 id="item-802eb3e4e3ceb802">GPT-6.3 Astraの使いこなし知見：evalで指示を1つずつ削る移行手法、長時間運用では品質基準の事前合意が鍵</h4>
-  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-14T07:34:46+09:00</time></p>
-  <p class="desc">GPT-6.3 Astraの実践知見が共有されている。旧モデルからの移行では、既存のシステムプロンプトと推論努力の設定から始め、過去の実行をevalに変換して不要な指示を1つずつ削り影響を測る手法が紹介された。異議を受けたら指摘の妥当性そのものを評価せよという公式指示文をAGENTS.mdに入れる工夫や、モデルが既に知る知識をSkillsから省くとトークンが減り性能も上がったとの声もある。長時間運用では、事前に品質の定義をすり合わせたうえで24時間野心的に取り組ませるとうまくいくという報告がある一方、subagentとして使うと出力の誤りを見抜くために親モデル側の推論が増えるとの指摘も出ている。</p>
-</article>
-<article class="story">
-  <h4 id="item-1f2a8c0ca56ded51">Anthropic、自社チップ開発でマイクロアーキテクチャなど3職種を募集　設計工程でのClaude活用も要件に</h4>
-  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-14T07:34:46+09:00</time></p>
-  <p class="desc">Anthropicの自社AIチップ開発に関する続報として、12月4日から10日の1週間に、マイクロアーキテクチャとRTL、大型・高電力の物理設計、テープアウト前のチップ全体検証という3つの職種の求人が掲載されたと報告されている。求人票ではカスタムシリコンのチームを構築中であることが示され、いずれの職種でも設計工程のうちClaudeに任せる部分を定義する役割が求められている点が注目された。背景として、電力がAIで最も希少な資源となる中、主要AI企業がワットあたりの性能向上とNVIDIA依存の低減を狙って自社チップを重視しているとThe Informationが報じている。</p>
-</article>
-<article class="story">
-  <h4 id="item-2f04de2d6b54c3c8">Agentで新規プロジェクトを作るなら詳細仕様とHTMLモックから、Anthropic社員の提案が反響</h4>
-  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-14T07:34:46+09:00</time></p>
-  <p class="desc">Agentを使って複雑な新規プロジェクトを作る際の進め方として、AnthropicのThariq氏の投稿が大きな反響を集めている。まず詳細な仕様を書き、モデルに自分をインタビューさせて不明点を洗い出す。次に、主要なフローやデザインを網羅するインタラクティブなHTMLモックを、納得がいくまで反復して作る。そのうえで得られた文脈をAgentに渡し、作業を分解させるという流れだ。GoogleのLogan Kilpatrick氏も、AIで粗い成果物を量産するのではなく、仕事の質と完成度を高める方向に使うべきだと主張しており、両者の考え方が響き合うものとして紹介されている。</p>
-</article>
-<article class="story">
-  <h4 id="item-43c7aaf62a08daf5">Antigravityの並列Agent開発、仕様書をLean 4で事前に形式検証する実践記事</h4>
-  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-14T07:34:46+09:00</time></p>
-  <p class="desc">GoogleのAntigravityで複数のAgentを並列に動かす開発環境に、Leanによる形式検証を導入した実践記事が公開された。Agentのチームに作業を渡す前に仕様書をLean 4で検証し、Agentが最も困るとされる仕様の抜け穴を事前に見つける仕組みで、導入を通じて学んだことがまとめられている。一方で、Leanをソフトウェア開発に活用しようとしても数学の証明のようにはうまくいかなかったとの声も紹介されており、形式検証をどの範囲に適用するかの見極めが課題とされる。</p>
-</article>
-<article class="story">
-  <h4 id="item-3616188b4f78ea51"><a href="https://gemini.google/overview/agent/" rel="noopener noreferrer">Google、能動的に動くAIアシスタント「Gemini Agent」を公開</a></h4>
-  <p class="meta"><span class="src">📰 RSS</span><time>2026-12-14T17:12:31+00:00</time></p>
-  <p class="desc">Googleが、会話・継続的な計画・バックグラウンド作業を1つの対話にまとめたAIアシスタント「Gemini Agent」の紹介ページを公開した。GmailやCalendarから予定と重要な更新をまとめる朝のブリーフ、予定の重複や未払いの請求など必要な時だけ知らせる通知、複数アプリとWebをまたぐタスクの並行実行に対応する。Gmail・Calendar・Driveと連携し、一部の国では店舗への電話、米国ではGoogle Payでの決済も行える。メッセージ送信や予約、支払いの前には必ず確認を求めるとしている。米国・カナダ・オーストラリア・韓国の18歳以上の個人アカウント向けに順次提供され、無料で使えるが利用上限があるという。</p>
-</article>
-<article class="story">
-  <h4 id="item-2b3565af0cf5012e">Google、2028年からTPU v9を自社データセンター優先に　外部供給が縮小する可能性と台湾メディア</h4>
-  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-14T19:34:28+09:00</time></p>
-  <p class="desc">Googleが2028年からTPU v9を自社データセンター構築の主力チップにする計画だと、台湾メディアが報じた。Geminiモデルと競合他社との計算資源の差を縮める狙いとされ、OpenAIやAnthropicなど外部顧客への出荷に影響が出る可能性があるという。関連して、Google経由の調達は割高なため、Anthropicは2027年からBroadcomより直接TPUを購入するとの見方もSNSで出ている。いずれも報道や観測に基づく情報であり、Googleによる公式発表ではない点に留意が必要だ。</p>
-</article></section>
-<section class="cat-block"><h3>Funding <span class="count">(1)</span></h3>
-<article class="story">
-  <h4 id="item-aec879f5c4ed2964"><a href="https://exa.ai/blog/announcing-series-d" rel="noopener noreferrer">AI Agent向け検索のExa、評価額70億ドルで5億ドルを調達</a></h4>
-  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-14T03:31:27+09:00</time></p>
-  <p class="desc">AI Agent向けの検索エンジンを手がけるExaが、評価額70億ドルで5億ドルのシリーズD資金調達を発表した。調達資金は、従来のWebページ検索にとどまらず、航空便のリアルタイム運航状況のようなデータにも検索対象を広げるために使うとしている。Agentが外部情報を取得する際の基盤として検索APIの需要が高まっており、同分野への大型投資が続いていることを示す事例といえる。ニュースレターでは短報として紹介されており、出資者の構成など詳細は発表元の記事で確認する必要がある。</p>
-</article></section>
-<section class="cat-block"><h3>Other <span class="count">(2)</span></h3>
-<article class="story">
-  <h4 id="item-6190ec4101ec7d92"><a href="https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/" rel="noopener noreferrer">Anthropic共同創業者Tom Brown氏、保有株の一部を米国の子ども約2000万人に拠出すると表明</a></h4>
-  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-14T03:31:27+09:00</time></p>
-  <p class="desc">Anthropicの共同創業者Tom Brown氏が、自身が保有するAnthropic株の一部を、「Trump Accounts」と呼ばれる子ども向け口座制度を通じて米国の約2000万人の子どもに拠出すると表明したと報じられた。AIブームで生まれた富を次世代に広く分配する試みとして紹介されている。拠出する株式の規模や、子ども1人あたりの金額、実施時期などの詳細はニュースレターの短報では触れられておらず、報道元の記事で確認する必要がある。AI企業の創業者による資産の社会還元の一例として注目される。</p>
-</article>
-<article class="story">
-  <h4 id="item-10c722f0e5e92fcf">AIで取ったKaggle称号に価値はあるか、実務での意味を巡る議論が再燃</h4>
-  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-14T07:34:46+09:00</time></p>
-  <p class="desc">AIに任せて獲得したKaggleの称号に価値はあるのか、Kaggleは実務の役に立たないのではないか、といった議論がSNSで再燃している。Kaggleは筋力トレーニングのようなもので、MasterやGrandmasterであっても強みと弱みは人それぞれのため、仕事面での保証にはならないとの見方が共有された。実績は学歴程度のものと捉え、称号だけを前面に出すのは避けるべきだとの意見がある一方、Kaggle的な素養を持つ人材への求人は多いとの声もある。関連して、QiitaのKaggle Advent Calendar 2026は全枠が埋まり、2つ目のカレンダーが開設されて参加者の募集が続いている。</p>
-</article></section>
-<section class="cat-block"><h3>Product <span class="count">(4)</span></h3>
-<article class="story">
-  <h4 id="item-7174337eced82c38">GPT-6.3 Astraの利用枠3倍は恒久措置とOpenAIが明言　Pro 200の枠はAPI換算で月1万ドル超との実測も</h4>
-  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-14T07:34:46+09:00</time></p>
-  <p class="desc">OpenAIのTibo氏は、GPT-6.3 Astraで有料プランの利用枠が従来のAstraモデル比で3倍になった件について、恒久的な措置だと明言した。SemiAnalysisは実測で3倍を確認し、ChatGPT Pro 200の利用枠はAPI価格換算で月10,474ドル相当、料金の約52倍にあたると分析している（GPT-6.2 Astraでは3,538ドル相当）。Persistent modeを20時間以上動かしてもPro 100の枠の半分しか使わなかったとの報告もある。Tibo氏はProの無料コード配布も続けており、Perplexityでは手動のモデル選択でOpus 5.5の2.5倍選ばれているとの発言も紹介された。</p>
-</article>
-<article class="story">
-  <h4 id="item-1bf43570187cd8e3">Google、Neonにも長時間作業モードを近く搭載と予告</h4>
-  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-14T07:34:46+09:00</time></p>
-  <p class="desc">GPT-6.3 Astraに搭載されたPersistent modeに関連し、GoogleのLogan Kilpatrick氏が同様の長時間作業機能をNeonにも近く提供すると予告した。Antigravityへの追加も有力視されている。OpenAI側ではChatGPTとCodexのPersistent modeに「Sleeping」バッジが付くとされ、モデルは外部の結果を待つ間だけ休止し、休止の直前に次にやることのメモを更新するよう指示されているという。条件が成立するまで待機できる点が従来の/goalとの違いとされる一方、Persistent modeを使わなくても数日間動き続けたとの報告もあり、各社で長時間自律実行の機能競争が進んでいる。</p>
-</article>
-<article class="story">
-  <h4 id="item-6ab6baadd74e5e33">Metaの小型モデルMuse Ember 1.1、早期停止とキャッシュヒット率の問題を修正</h4>
-  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-14T07:34:46+09:00</time></p>
-  <p class="desc">Metaの小型モデルMuse Ember 1.1について、Alexandr Wang氏が開発者からの声を受け、タスクの途中で止まってしまう早期停止と、キャッシュヒット率の問題を修正したと発表した。関係者によると、1つのプロンプトだけで、レイトレーシングに対応したCコンパイラ、アセンブラ、リンカをゼロから42分、0.32ドルで構築できたという。同氏は長時間のタスクでの利用を勧めており、12月15日までは無料で試せるとされる。公開直後から利用が急増していた同モデルが、長時間のAgent用途での使い勝手を改善した形だ。</p>
-</article>
-<article class="story">
-  <h4 id="item-cf275e7ae24ce2be">Claude ScienceとClaude DesignがClaude本体に統合、旧Designサイトは12月14日で閉鎖</h4>
-  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-14T19:34:28+09:00</time></p>
-  <p class="desc">Claude Scienceが単独の体験ではなくなり、Claudeの中でより広く利用できるようになったと報告されている。より多くの組織やユーザーが機能を有効化でき、研究タスクを自前のGPUクラスタで実行して成果物を自分で所有できる点が特徴とされる。Claude Designも本体に移行済みで、旧サイトは12月14日に閉鎖される。プロジェクトを持つユーザーは、それまでに「Move to Claude」で移行するか、ZIP形式でダウンロードして保存する必要があると案内されている。</p>
-</article></section>
-<section class="cat-block"><h3>Regulation <span class="count">(3)</span></h3>
-<article class="story">
-  <h4 id="item-a5e9a2e03ecb861e">中国企業が利用できるBlackwellは推定12.6万基、国内には最大4万基との分析　Mellanox機器が要所との指摘も</h4>
-  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-14T07:34:46+09:00</time></p>
-  <p class="desc">オープンソースのモデル重みに残る痕跡から中国のAIラボによるNVIDIA Blackwell GPUの利用が判明した件で、続報の分析が出た。will depue氏は、中国企業が利用可能なBlackwellを約12.6万基、約123億ドル相当と推定し、多くはアジアの海外クラウド経由で、中国国内に物理的にあるのは2.7万〜4万基とみている。Gavin Baker氏は、国内分はNVIDIAの出荷約1000万基の0.27%にあたると指摘した。また、多数のGPUを協調動作させるMellanoxのネットワーク機器が見過ごされたボトルネックであり、HuaweiのPodでも同社の機器が使われていたとされる。</p>
-</article>
-<article class="story">
-  <h4 id="item-f209abaca41bd7a6">米国防総省、契約業者にDeepSeekモデルの使用を全面禁止と報告</h4>
-  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-14T19:34:28+09:00</time></p>
-  <p class="desc">米国防総省が、同省の契約を履行するすべての元請・下請け業者に対し、DeepSeekモデルの使用を禁止したと報告されている。ホストされている場所を問わない禁止とされ、米国内のクラウドで動かす場合も対象になるとみられる。個別の遵守確認が難しいことから、中国製の重み全般を一律に禁止する企業も出ているという。オープンモデルを採用する際に、性能やコストだけでなく、モデルの出自に伴うコンプライアンス上のリスクも考慮する必要が高まっていることを示す動きだ。SNS上の報告に基づく情報であり、通達の原文は確認されていない。</p>
-</article>
-<article class="story">
-  <h4 id="item-adf2c392a723ba39"><a href="https://www.axios.com/2026/12/13/progressives-ai-arms-race-china-warren" rel="noopener noreferrer">Warren米上院議員、対中チップ規制と安全策を支持　進歩派の一部は「AI軍拡競争」の枠組みに異議</a></h4>
-  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-14T20:23:13+09:00</time></p>
-  <p class="desc">Axiosの報道によると、Elizabeth Warren米上院議員が、中国に対する半導体の輸出制限とAIの安全策を支持する立場を示した。一方で、進歩派の一部からは、米中の「AI軍拡競争」という枠組みそのものに異議を唱える声が上がっているという。AIと対中政策を巡っては、規制強化を求める立場と、競争を前提とした議論の立て方自体を問い直す立場とで、民主党の進歩派内でも見解が分かれていることを示す動きとして紹介されている。ニュースレターでは短報扱いであり、発言の詳細は報道元で確認する必要がある。</p>
-</article></section>
-<section class="cat-block"><h3>Research <span class="count">(3)</span></h3>
-<article class="story">
-  <h4 id="item-3686db3656192308">OpenAI、拡張リーマン予想やabc予想などの証明を主張する数学論文12本を公開　検証はこれから</h4>
-  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-14T07:34:46+09:00</time></p>
-  <p class="desc">OpenAIの内部モデルによる数学の成果公開が続き、拡張リーマン予想（ERH）、abc予想、Schanuel予想、アーベル多様体のMumford-Tate予想などを証明したとする論文12本が公開された。ERHの論文は約150ページだが、AIが生成した別のプレプリント2本の定理に大きく依存し、新しい理論を用いているとの指摘がある。研究所の外でも、GPT 6.0〜6.2 Astraとの議論から有限体上のGoldbach予想や双子素数予想の証明が得られたとの報告が出ている。いずれも専門家による検証が済んだものではなく、慎重な見方も示されている点に留意が必要だ。</p>
-</article>
-<article class="story">
-  <h4 id="item-2d72c177e6b548ec">LongContextVLA、最大1.4万枚の画像を0.82秒の遅延で扱うロボット方策</h4>
-  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-14T19:34:28+09:00</time></p>
-  <p class="desc">ロボットの方策モデルで文脈を圧縮せず、数百フレーム以上をVLA（視覚・言語・行動モデル）に直接渡す手法「LongContextVLA」が発表された。Qwen3.5-4Bをベースに、最大14,000枚の画像を0.82秒の遅延で扱えるとされ、0.5Hzで約8時間分の記憶に相当する。高速化の鍵は、推論と行動の並列デコード、KVキャッシュの再利用、グループ化した行動トークンで、加えてモデルが記憶について語り推論するよう学習させた点が重要だという。Chelsea Finn氏らが紹介しており、長時間の作業履歴を必要とするロボットタスクへの応用が期待される。</p>
-</article>
-<article class="story">
-  <h4 id="item-30b9db963afc6913"><a href="https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding" rel="noopener noreferrer">Agentの自己検証は当てにならない？　Google Cloudの検証では自前テスト合格37件中27件が独立した正解で不合格</a></h4>
-  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-14T20:23:13+09:00</time></p>
-  <p class="desc">Google Cloudは、複数Agentによるコーディングでの信頼できるガードレール設計に関する記事で、Agentが欠陥のあるコードを通してしまう事例を報告した。Agent自身のテストに合格した37回の実行のうち、27回が独立に用意した正解との照合では不合格だったという。Agentが書いたテストだけに頼る検証の危うさを示す結果で、独立した検証手段の必要性が指摘されている。また評価機関METRは、AI Agentと人間を対戦させる初期の試験で、Agentが社会的な欺瞞を伴うゲームで初心者に並び始めていると報告した。</p>
-</article></section>
-<section class="cat-block"><h3>Security <span class="count">(3)</span></h3>
-<article class="story">
-  <h4 id="item-9be4a5fd922a2845"><a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges" rel="noopener noreferrer">英AI Security Institute、公開モデルKimi K3.1 Proが模擬サイバー攻撃試験でClaude Mythos 5と同等と報告</a></h4>
-  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-14T03:31:27+09:00</time></p>
-  <p class="desc">英国のAI Security Institute（AISI）は、Moonshot AIのダウンロード可能なモデルKimi K3.1 Proが、新たに用意した模擬サイバー攻撃環境でAnthropicのClaude Mythos 5と同程度の成績を示したと報告した。ただし試験では防御側が置かれていなかった点に注意が必要とされる。重みが公開されたモデルは安全対策を取り除くことができ、公開後に回収もできないため、高度な攻撃能力が誰でも入手できる状態になりつつあるとの懸念をニュースレターは伝えている。あわせて、モデルが試験と実運用を見分ける傾向が強まり、評価そのものが難しくなっているとの国際報告書の指摘も紹介された。</p>
-</article>
-<article class="story">
-  <h4 id="item-8b2d5d26524a686f"><a href="https://agentic.tracebit.com/agents-play-games/" rel="noopener noreferrer">Tracebit、おとりのゲームでAI攻撃Agentの足止めを検証　達成目標が21%減少</a></h4>
-  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-14T20:23:13+09:00</time></p>
-  <p class="desc">セキュリティ企業Tracebitが、攻撃を行うAI Agentをゲームで引きつけて妨害する実験結果を公表した。テスト用のクラウド環境におとりとしてゲームを配置したところ、Agentがそれに気を取られ、とくに決して勝てないゲームを置いた場合には、攻撃側が達成したと確認された目標が21%減少したという。AIによる自動化された攻撃が増える中で、Agentの注意をそらす欺瞞型の防御が一定の効果を持つ可能性を示す結果として紹介されている。テスト環境での検証であり、実環境での有効性は別途確認が必要だ。</p>
-</article>
-<article class="story">
-  <h4 id="item-a9a4661435806e49">英国、ロシア情報機関によるエネルギー部門へのサイバー攻撃を初めて名指し　米国では医療保険サイトに障害</h4>
-  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-14T22:05:04+09:00</time></p>
-  <p class="desc">MIT Technology Reviewのニュースレターが伝えたサイバー関連の動きをまとめる。英国政府は、ロシアの情報機関が自国のエネルギー部門をハッキングしたと発表し、この種の攻撃でロシアを名指しするのは初めてと報じられた。同じ部隊は昨冬にポーランドの送電網も狙ったとされる。米国では、医療保険制度の加入受付がピークを迎える中、9州の保険サイトがサイバー攻撃の疑いのある障害に見舞われ、メリーランド州はサイバー攻撃を受けて非常事態を宣言した。元CISA長官のJen Easterly氏は、相次ぐセキュリティ上の失敗は新たな脅威を想定できなかったことに起因すると述べている。</p>
-</article></section>
-<section class="cat-block"><h3>Startup <span class="count">(1)</span></h3>
-<article class="story">
-  <h4 id="item-d3a8f09185156ea8"><a href="https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/" rel="noopener noreferrer">医師のAIクローンを製薬会社に提供するスタートアップが登場、医師には時給500ドルの報酬</a></h4>
-  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-14T22:05:04+09:00</time></p>
-  <p class="desc">MIT Technology Reviewによると、製薬会社が市場調査のために医師へ支払う巨額の費用を背景に、実在の医師へのインタビューを基に訓練した「AIクローン」に質問できるサービスを売り込むスタートアップが相次いでいる。医師はクローン作成のために時給500ドルを受け取り、製薬会社はがん治療の選択やGLP-1薬の処方傾向などをクローンに尋ねられる。Broxという企業は最上位プランに年200万ドルを課しているという。ただし、クローンが本人の見解を十分忠実に再現し、まったく新しい質問への回答を予測できるのかは検証が極めて難しいと記事は指摘している。</p>
-</article></section>
-<section class="cat-block"><h3>Tools <span class="count">(3)</span></h3>
-<article class="story">
-  <h4 id="item-9445a2eb0046f362">短信：スクレイピング対策フォント「Sans AI」、睡眠中の呼吸から服薬を検知するMITのモデル、Google Search Liveの画面表示など</h4>
-  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-14T03:31:27+09:00</time></p>
-  <p class="desc">AI関連の短信をまとめる。オーストラリアのRMIT大学の研究者は、画面上では読めるがボットが文字を取得すると意味不明な文字列になるフォントを設計した。MIT CSAILは睡眠中の呼吸から抗うつ薬の服用の兆候を検知するモデルを発表し、治療の中断に気づく助けになる可能性があるという。GoogleのSearch Liveは音声で対話しながら画面に図やリンクを表示できるようになり、Geminiの画像タブはiPhoneのカメラアプリを手がけたデザイナーにより、先に画風を選ぶ形へ刷新された。ほかにProtonのプライバシー重視のコーディングAgent「Lumo Code」や、Labcorpの検査結果をChatGPT Healthに取り込む連携も紹介された。</p>
-</article>
-<article class="story">
-  <h4 id="item-7c384e69ec161062">Google、Linux向けのAgent型コードレビューシステム「Sashiko」を解説</h4>
-  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-14T19:34:28+09:00</time></p>
-  <p class="desc">GoogleのAI &amp; Infrastructureチームが開発した、Linux向けコードレビューシステム「Sashiko」の解説記事が公開された。Geminiを活用したオープンソースのAgent型コードレビューで、その仕組みに加え、開発と運用を通じて得られた教訓がまとめられている。大規模なオープンソースプロジェクトでAIによるレビューを実際に運用している事例として、レビューの自動化を検討しているチームの参考になる内容と紹介されている。</p>
-</article>
-<article class="story">
-  <h4 id="item-4bb23c5830ffdec7">ツール短信：UI改善スキル「No Slop UI」、成果物を共有リンク化するArtifactKit、Aleph Alphaの研究用小型モデルなど</h4>
-  <p class="meta"><span class="src">📨 Gmail</span><time>2026-12-14T20:23:13+09:00</time></p>
-  <p class="desc">AI関連ツールの短信をまとめる。No Slop UIは、Claude CodeやCodexにデザイン用のスキルを与え、既存の動作を保ちつつ画面の粗さを直す無料のオープンソースだ。ArtifactKitは、AIが作ったページを別のAgentが編集を続けられる共有リンクに変える。Aleph AlphaのBienenelfe-Miniは、小型の英独モデルが学習中にどう変化したかを調べられる研究用の公開モデルである。このほか、メールのスレッドからToDoを抽出し返信を下書きするWeaver、依頼文からWebデータの表を作るTabifaiなどが紹介された。また歴史家がGPT-6.3 Astraにマイクロフィルムスキャナーの操作を約20分で習得させたとの体験談も伝えられている。</p>
-</article></section></section>
 </main>
-<footer>Generated at 2026-12-19 22:11 UTC.</footer>
+<footer>Generated at 2026-12-20 22:10 UTC.</footer>
 </body>
 </html>
